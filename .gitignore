@@ -1,0 +1,14 @@
+*.log
+/.verify*/
+/.obsidian/workspace*.json
+/.obsidian/cache/
+/.obsidian/plugins/
+/.trash/
+/.env
+/.env.*
+*.pfx
+*.keystore
+*.pem
+*.key
+Thumbs.db
+.DS_Store
