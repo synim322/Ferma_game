@@ -1,5 +1,19 @@
 # Звук Island Jam
 
+## Первая установка
+
+Установи [uv](https://docs.astral.sh/uv/getting-started/installation/). На Mac используй `brew install uv portaudio ffmpeg`. В корне Ferma_game выполни
+
+```sh
+uv run --no-project --python 3.11 Art/Audio/setup_audio.py
+```
+
+Скрипт установит библиотеки, банк GeneralUser GS и два голоса Piper в `.audio-tools`. При несовпадении контрольной суммы загрузка прервётся, а существующие файлы останутся на месте. В Windows запусти `.\Art\Audio\audio.cmd demo`. На Mac выполни `source .audio-tools/venv/bin/activate`, затем `python Art/Audio/audio.py demo`. Для эффектов используй `python Art/Audio/studio.py sfx`. Результат появится в `Art/Audio/Preview`.
+
+Для Silero и Demucs добавь `--studio` к команде установки. Это отдельное окружение в `.audio-tools/studio`. В Windows x64 оно использует PyTorch с CUDA 12.8. На Mac для реплики выполни `.audio-tools/studio/bin/python Art/Audio/studio.py voice "Привет, остров!"`, для разделения дорожек — `.audio-tools/studio/bin/python -m demucs -d cpu track.wav`. Подставь путь к своей записи. Веса Demucs загружаются при первом запуске.
+
+Audacity, FFmpeg, ACE-Step и веса Stable Audio устанавливаются отдельно. Ярлыки `studio.cmd edit` и `studio.cmd ui` рассчитаны на пути рабочего ПК. Если программы установлены в другие папки, запускай их напрямую. [Памятка для Windows и macOS](<../../05 Разработка/Island Jam — Быстрый старт.docx>)
+
 ## Вокал студии 0.18.1
 
 [Первый рассвет · MP3 320 кбит/с](<Первый рассвет 0.18.1.mp3>) · [WAV из Unity](<Preview/Первый рассвет 0.18.1.wav>) · [Вокал до и после](<Вокал до и после.mp3>)
