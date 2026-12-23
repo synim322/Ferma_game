@@ -1,0 +1,1209 @@
+AU|Австралия|Australia|Канберра|Canberra|S
+AU|Австралия|Australia|Сидней|Sydney|S
+AU|Австралия|Australia|Мельбурн|Melbourne|S
+AU|Австралия|Australia|Брисбен|Brisbane|S
+AU|Австралия|Australia|Перт|Perth|S
+AU|Австралия|Australia|Аделаида|Adelaide|S
+AU|Австралия|Australia|Ньюкасл|Newcastle|S
+AU|Австралия|Australia|Голд-Кост|Gold Coast|S
+AU|Австралия|Australia|Кэрнс|Cairns|S
+AU|Австралия|Australia|Таунсвилл|Townsville|S
+AU|Австралия|Australia|Дарвин|Darwin|S
+AU|Австралия|Australia|Бендиго|Bendigo|S
+AU|Австралия|Australia|Хобарт|Hobart|S
+AU|Австралия|Australia|Манджера|Mandurah|S
+AU|Австралия|Australia|Рокгемптон|Rockhampton|S
+AU|Австралия|Australia|Ориндж|Orange|S
+AU|Австралия|Australia|Калгурли|Kalgoorlie|S
+AU|Австралия|Australia|Маунт-Айза|Mount Isa|S
+AU|Австралия|Australia|Даббо|Dubbo|S
+AU|Австралия|Australia|Алис-Спрингс|Alice Springs|S
+AU|Австралия|Australia|Джералдтон|Geraldton|S
+AU|Австралия|Australia|Албани|Albany|S
+AU|Австралия|Australia|Армидейл|Armidale|S
+AU|Австралия|Australia|Уайалла|Whyalla|S
+AU|Австралия|Australia|Девонпорт|Devonport|S
+AU|Австралия|Australia|Брокен-Хилл|Broken Hill|S
+AU|Австралия|Australia|Каррата|Karratha|S
+AU|Австралия|Australia|Гриффит|Griffith|S
+AU|Австралия|Australia|Порт-Хедленд|Port Hedland|S
+AU|Австралия|Australia|Уонгаратта|Wangaratta|S
+AU|Австралия|Australia|Порт-Линкольн|Port Lincoln|S
+AU|Австралия|Australia|Брум|Broome|S
+AU|Австралия|Australia|Портленд|Portland|S
+AU|Австралия|Australia|Басселтон|Busselton|S
+AU|Австралия|Australia|Кэтрин|Katherine|S
+AU|Австралия|Australia|Виндора|Windorah|S
+AT|Австрия|Austria|Вена|Vienna|N
+AZ|Азербайджан|Azerbaijan|Баку|Baku|N
+AX|Аландские о-ва|Åland Islands|Мариехамн|Mariehamn|N
+AL|Албания|Albania|Тирана|Tirana|N
+DZ|Алжир|Algeria|Алжир|Algiers|N
+DZ|Алжир|Algeria|Оран|Oran|N
+DZ|Алжир|Algeria|Константина|Constantine|N
+DZ|Алжир|Algeria|Аннаба|Annaba|N
+DZ|Алжир|Algeria|Гардая|Ghardaia|N
+DZ|Алжир|Algeria|Таманрассет|Tamanrasset|N
+AS|Американское Самоа|American Samoa|Паго-Паго|Pago Pago|S
+AO|Ангола|Angola|Луанда|Luanda|S
+AO|Ангола|Angola|Уамбо|Huambo|S
+AO|Ангола|Angola|Бенгела|Benguela|S
+AO|Ангола|Angola|Намибе|Moçâmedes|S
+AO|Ангола|Angola|Маланже|Malanje|S
+AO|Ангола|Angola|Лубанго|Lubango|S
+AO|Ангола|Angola|Менонгве|Menongue|S
+AD|Андорра|Andorra|Андорра-ла-Велья|Andorra|N
+AG|Антигуа и Барбуда|Antigua & Barbuda|Сент-Джонс|Saint John's|N
+AR|Аргентина|Argentina|Буэнос-Айрес|Buenos Aires|S
+AR|Аргентина|Argentina|Кордова|Córdoba|S
+AR|Аргентина|Argentina|Росарио|Rosario|S
+AR|Аргентина|Argentina|Мендоса|Mendoza|S
+AR|Аргентина|Argentina|Сан-Мигель-де-Тукуман|Tucumán|S
+AR|Аргентина|Argentina|Мар-дель-Плата|Mar del Plata|S
+AR|Аргентина|Argentina|Сальта|Salta|S
+AR|Аргентина|Argentina|Санта-Фе|Santa Fe|S
+AR|Аргентина|Argentina|Сан-Хуан|San Juan|S
+AR|Аргентина|Argentina|Посадас|Posadas|S
+AR|Аргентина|Argentina|Баия-Бланка|Bahía Blanca|S
+AR|Аргентина|Argentina|Неукен|Neuquén|S
+AR|Аргентина|Argentina|Формоса|Formosa|S
+AR|Аргентина|Argentina|Комодоро-Ривадавия|Comodoro Rivadavia|S
+AR|Аргентина|Argentina|Санта-Роса|Santa Rosa|S
+AR|Аргентина|Argentina|Сан-Карлос-де-Барилоче|Bariloche|S
+AR|Аргентина|Argentina|Рио-Гальегос|Río Gallegos|S
+AR|Аргентина|Argentina|Росон|Rawson|S
+AR|Аргентина|Argentina|Эль-Калафате|El Calafate|S
+AR|Аргентина|Argentina|Пуэрто-Десеадо|Puerto Deseado|S
+AM|Армения|Armenia|Ереван|Yerevan|N
+AW|Аруба|Aruba|Ораньестад|Oranjestad|N
+AF|Афганистан|Afghanistan|Кабул|Kabul|N
+AF|Афганистан|Afghanistan|Кандагар|Kandahar|N
+AF|Афганистан|Afghanistan|Герат|Herat|N
+AF|Афганистан|Afghanistan|Мазари-Шариф|Mazar-i-Sharif|N
+BS|Багамы|Bahamas|Нассау|Nassau|N
+BS|Багамы|Bahamas|Фрипорт|Freeport|N
+BD|Бангладеш|Bangladesh|Дакка|Dhaka|N
+BD|Бангладеш|Bangladesh|Читтагонг|Chattogram|N
+BD|Бангладеш|Bangladesh|Кхулна|Khulna|N
+BD|Бангладеш|Bangladesh|Раджшахи|Rajshahi|N
+BB|Барбадос|Barbados|Бриджтаун|Bridgetown|N
+BH|Бахрейн|Bahrain|Манама|Manama|N
+BY|Беларусь|Belarus|Минск|Minsk|N
+BY|Беларусь|Belarus|Брест|Brest|N
+BZ|Белиз|Belize|Бельмопан|Belmopan|N
+BE|Бельгия|Belgium|Брюссель|Brussels|N
+BJ|Бенин|Benin|Котону|Cotonou|N
+BJ|Бенин|Benin|Порто-Ново|Porto-Novo|N
+BJ|Бенин|Benin|Параку|Parakou|N
+BM|Бермудские о-ва|Bermuda|Гамильтон|Hamilton|N
+BG|Болгария|Bulgaria|София|Sofia|N
+BO|Боливия|Bolivia|Ла-Пас|La Paz|S
+BO|Боливия|Bolivia|Сукре|Sucre|S
+BO|Боливия|Bolivia|Санта-Крус-де-ла-Сьерра|Santa Cruz|S
+BO|Боливия|Bolivia|Тариха|Tarija|S
+BO|Боливия|Bolivia|Тринидад|Trinidad|S
+BO|Боливия|Bolivia|Риберальта|Riberalta|S
+BA|Босния и Герцеговина|Bosnia & Herzegovina|Сараево|Sarajevo|N
+BA|Босния и Герцеговина|Bosnia & Herzegovina|Баня-Лука|Banja Luka|N
+BW|Ботсвана|Botswana|Габороне|Gaborone|S
+BW|Ботсвана|Botswana|Франсистаун|Francistown|S
+BW|Ботсвана|Botswana|Махалапье|Mahalapye|S
+BW|Ботсвана|Botswana|Серове|Serowe|S
+BR|Бразилия|Brazil|Бразилиа|Brasília|S
+BR|Бразилия|Brazil|Сан-Паулу|São Paulo|S
+BR|Бразилия|Brazil|Рио-де-Жанейро|Rio de Janeiro|S
+BR|Бразилия|Brazil|Белу-Оризонти|Belo Horizonte|S
+BR|Бразилия|Brazil|Порту-Алегри|Porto Alegre|S
+BR|Бразилия|Brazil|Ресифи|Recife|S
+BR|Бразилия|Brazil|Форталеза|Fortaleza|S
+BR|Бразилия|Brazil|Салвадор|Salvador|S
+BR|Бразилия|Brazil|Куритиба|Curitiba|S
+BR|Бразилия|Brazil|Кампинас|Campinas|S
+BR|Бразилия|Brazil|Белен|Belém|S
+BR|Бразилия|Brazil|Гояния|Goiânia|S
+BR|Бразилия|Brazil|Манаус|Manaus|S
+BR|Бразилия|Brazil|Вила-Велья|Vila Velha|S
+BR|Бразилия|Brazil|Масейо|Maceió|S
+BR|Бразилия|Brazil|Натал|Natal|S
+BR|Бразилия|Brazil|Сан-Луис|São Luís|S
+BR|Бразилия|Brazil|Флорианополис|Florianópolis|S
+BR|Бразилия|Brazil|Терезина|Teresina|S
+BR|Бразилия|Brazil|Куяба|Cuiabá|S
+BR|Бразилия|Brazil|Кампу-Гранди|Campo Grande|S
+BR|Бразилия|Brazil|Уберландия|Uberlândia|S
+BR|Бразилия|Brazil|Сорокаба|Sorocaba|S
+BR|Бразилия|Brazil|Рибейран-Прету|Ribeirão Preto|S
+BR|Бразилия|Brazil|Макапа|Macapá|N
+BR|Бразилия|Brazil|Фейра-ди-Сантана|Feira de Santana|S
+BR|Бразилия|Brazil|Кашиас-ду-Сул|Caxias do Sul|S
+BR|Бразилия|Brazil|Монтис-Кларус|Montes Claros|S
+BR|Бразилия|Brazil|Пелотас|Pelotas|S
+BR|Бразилия|Brazil|Витория-да-Конкиста|Vitória da Conquista|S
+BR|Бразилия|Brazil|Порту-Велью|Porto Velho|S
+BR|Бразилия|Brazil|Понта-Гроса|Ponta Grossa|S
+BR|Бразилия|Brazil|Петролина|Petrolina|S
+BR|Бразилия|Brazil|Риу-Бранку|Rio Branco|S
+BR|Бразилия|Brazil|Боа-Виста|Boa Vista|N
+BR|Бразилия|Brazil|Сантарен|Santarém|S
+BR|Бразилия|Brazil|Мараба|Marabá|S
+BR|Бразилия|Brazil|Баррейрас|Barreiras|S
+BR|Бразилия|Brazil|Кашиас|Caxias|S
+BR|Бразилия|Brazil|Корумба|Corumbá|S
+BR|Бразилия|Brazil|Жи-Парана|Ji-Paraná|S
+BR|Бразилия|Brazil|Вильена|Vilhena|S
+BR|Бразилия|Brazil|Крузейру-ду-Сул|Cruzeiro do Sul|S
+BR|Бразилия|Brazil|Алта-Флореста|Alta Floresta|S
+BR|Бразилия|Brazil|Колидер|Colíder|S
+BR|Бразилия|Brazil|Алворада|Alvorada|S
+BN|Бруней|Brunei|Бандар-Сери-Бегаван|Bandar Seri Begawan|N
+BF|Буркина-Фасо|Burkina Faso|Уагадугу|Ouagadougou|N
+BF|Буркина-Фасо|Burkina Faso|Бобо-Диуласо|Bobo Dioulasso|N
+BI|Бурунди|Burundi|Бужумбура|Bujumbura|S
+BT|Бутан|Bhutan|Тхимпху|Thimphu|N
+VU|Вануату|Vanuatu|Порт-Вила|Port Vila|S
+VA|Ватикан|Vatican City|Ватикан|Vatican City|N
+GB|Великобритания|United Kingdom|Лондон|London|N
+GB|Великобритания|United Kingdom|Бирмингем|Birmingham|N
+GB|Великобритания|United Kingdom|Манчестер|Manchester|N
+GB|Великобритания|United Kingdom|Глазго|Glasgow|N
+GB|Великобритания|United Kingdom|Кардифф|Cardiff|N
+GB|Великобритания|United Kingdom|Эдинбург|Edinburgh|N
+GB|Великобритания|United Kingdom|Белфаст|Belfast|N
+HU|Венгрия|Hungary|Будапешт|Budapest|N
+VE|Венесуэла|Venezuela|Каракас|Caracas|N
+VE|Венесуэла|Venezuela|Маракайбо|Maracaibo|N
+VE|Венесуэла|Venezuela|Валенсия|Valencia|N
+VE|Венесуэла|Venezuela|Сьюдад-Гуаяна|Ciudad Guayana|N
+VE|Венесуэла|Venezuela|Сан-Кристобаль|San Cristóbal|N
+VE|Венесуэла|Venezuela|Мерида|Mérida|N
+VE|Венесуэла|Venezuela|Пуэрто-Аякучо|Puerto Ayacucho|N
+TL|Восточный Тимор|Timor-Leste|Дили|Dili|S
+VN|Вьетнам|Vietnam|Ханой|Hanoi|N
+VN|Вьетнам|Vietnam|Хошимин|Ho Chi Minh City|N
+VN|Вьетнам|Vietnam|Хайфон|Haiphong|N
+VN|Вьетнам|Vietnam|Дананг|Da Nang|N
+GA|Габон|Gabon|Либревиль|Libreville|N
+GA|Габон|Gabon|Порт-Жантиль|Port-Gentil|S
+GA|Габон|Gabon|Франсвиль|Franceville|S
+HT|Гаити|Haiti|Порт-о-Пренс|Port-au-Prince|N
+GY|Гайана|Guyana|Джорджтаун|Georgetown|N
+GM|Гамбия|Gambia|Банжул|Banjul|N
+GH|Гана|Ghana|Аккра|Accra|N
+GP|Гваделупа|Guadeloupe|Бас-Тер|Basse-terre|N
+GT|Гватемала|Guatemala|Гватемала|Guatemala City|N
+GT|Гватемала|Guatemala|Кесальтенанго|Quetzaltenango|N
+GN|Гвинея|Guinea|Конакри|Conakry|N
+GN|Гвинея|Guinea|Нзерекоре|Nzérékoré|N
+GN|Гвинея|Guinea|Канкан|Kankan|N
+GW|Гвинея-Бисау|Guinea-Bissau|Бисау|Bissau|N
+DE|Германия|Germany|Берлин|Berlin|N
+DE|Германия|Germany|Франкфурт-на-Майне|Frankfurt|N
+DE|Германия|Germany|Гамбург|Hamburg|N
+DE|Германия|Germany|Мюнхен|Munich|N
+DE|Германия|Germany|Дрезден|Dresden|N
+GI|Гибралтар|Gibraltar|Гибралтар|Gibraltar|N
+HN|Гондурас|Honduras|Тегусигальпа|Tegucigalpa|N
+HK|Гонконг (САР)|Hong Kong SAR|Гонконг|Hong Kong|N
+GD|Гренада|Grenada|Сент-Джорджес|Saint George's|N
+GL|Гренландия|Greenland|Нуук|Nuuk|N
+GL|Гренландия|Greenland|Сисимиут|Sisimiut|N
+GL|Гренландия|Greenland|Упернавик|Upernavik|N
+GL|Гренландия|Greenland|Каанаак|Qaanaaq|N
+GL|Гренландия|Greenland|Нарсарсуак|Narsarsuaq|N
+GR|Греция|Greece|Афины|Athens|N
+GR|Греция|Greece|Салоники|Thessaloniki|N
+GE|Грузия|Georgia|Тбилиси|Tbilisi|N
+GE|Грузия|Georgia|Батуми|Batumi|N
+GE|Грузия|Georgia|Сухум|Sukhumi|N
+GU|Гуам|Guam|Хагатна|Agana|N
+DK|Дания|Denmark|Копенгаген|København|N
+DJ|Джибути|Djibouti|Джибути|Djibouti|N
+DM|Доминика|Dominica|Розо|Roseau|N
+DO|Доминиканская Республика|Dominican Republic|Санто-Доминго|Santo Domingo|N
+DO|Доминиканская Республика|Dominican Republic|Сантьяго-де-лос-Трейнта-Кабальерос|Santiago|N
+EG|Египет|Egypt|Каир|Cairo|N
+EG|Египет|Egypt|Александрия|Alexandria|N
+EG|Египет|Egypt|Порт-Саид|Bur Said|N
+EG|Египет|Egypt|Луксор|Luxor|N
+EG|Египет|Egypt|Суэц|Suez|N
+EG|Египет|Egypt|Асьют|Asyut|N
+EG|Египет|Egypt|Файюм|El Faiyum|N
+EG|Египет|Egypt|Асуан|Aswan|N
+ZM|Замбия|Zambia|Лусака|Lusaka|S
+ZM|Замбия|Zambia|Китве-Нкана|Kitwe|S
+ZM|Замбия|Zambia|Кабве|Kabwe|S
+ZM|Замбия|Zambia|Ливингстон|Livingstone|S
+ZM|Замбия|Zambia|Муфулира|Mufulira|S
+ZM|Замбия|Zambia|Чипата|Chipata|S
+EH|Западная Сахара|Western Sahara|Бир-Лелу|Bir Lehlou|N
+ZW|Зимбабве|Zimbabwe|Хараре|Harare|S
+ZW|Зимбабве|Zimbabwe|Булавайо|Bulawayo|S
+ZW|Зимбабве|Zimbabwe|Читунгвиза|Chitungwiza|S
+IL|Израиль|Israel|Иерусалим|Jerusalem|N
+IL|Израиль|Israel|Тель-Авив|Tel Aviv|N
+IN|Индия|India|Нью-Дели|New Delhi|N
+IN|Индия|India|Мумбаи|Mumbai|N
+IN|Индия|India|Дели|Delhi|N
+IN|Индия|India|Калькутта|Kolkata|N
+IN|Индия|India|Ченнаи|Chennai|N
+IN|Индия|India|Бангалор|Bengaluru|N
+IN|Индия|India|Хайдарабад|Hyderabad|N
+IN|Индия|India|Амаравати|Amaravati|N
+IN|Индия|India|Ахмадабад|Ahmedabad|N
+IN|Индия|India|Пуна|Pune|N
+IN|Индия|India|Сурат|Surat|N
+IN|Индия|India|Канпур|Kanpur|N
+IN|Индия|India|Джайпур|Jaipur|N
+IN|Индия|India|Лакхнау|Lucknow|N
+IN|Индия|India|Нагпур|Nagpur|N
+IN|Индия|India|Патна|Patna|N
+IN|Индия|India|Индаур|Indore|N
+IN|Индия|India|Вадодара|Vadodara|N
+IN|Индия|India|Бхопал|Bhopal|N
+IN|Индия|India|Коимбатур|Coimbatore|N
+IN|Индия|India|Лудхияна|Ludhiana|N
+IN|Индия|India|Агра|Agra|N
+IN|Индия|India|Вишакхапатнам|Vishakhapatnam|N
+IN|Индия|India|Кочин|Kochi|N
+IN|Индия|India|Насик|Nasik|N
+IN|Индия|India|Мератх|Meerut|N
+IN|Индия|India|Фаридабад|Faridabad|N
+IN|Индия|India|Варанаси|Varanasi|N
+IN|Индия|India|Газиабад|Ghaziabad|N
+IN|Индия|India|Асансол|Asansol|N
+IN|Индия|India|Джамшедпур|Jamshedpur|N
+IN|Индия|India|Мадурай|Madurai|N
+IN|Индия|India|Джабалпур|Jabalpur|N
+IN|Индия|India|Раджкот|Rajkot|N
+IN|Индия|India|Дханбад|Dhanbad|N
+IN|Индия|India|Амритсар|Amritsar|N
+IN|Индия|India|Праяградж|Allahabad|N
+IN|Индия|India|Сринагар|Srinagar|N
+IN|Индия|India|Виджаявада|Vijayawada|N
+IN|Индия|India|Аурангабад|Aurangabad|N
+IN|Индия|India|Бхилаи|Bhilai|N
+IN|Индия|India|Солапур|Sholapur|N
+IN|Индия|India|Ранчи|Ranchi|N
+IN|Индия|India|Джодхпур|Jodhpur|N
+IN|Индия|India|Гувахати|Guwahati|N
+IN|Индия|India|Чандигарх|Chandigarh|N
+IN|Индия|India|Гвалиор|Gwalior|N
+IN|Индия|India|Тривандрам|Thiruvananthapuram|N
+IN|Индия|India|Кожикоде|Kozhikode|N
+IN|Индия|India|Тируччираппалли|Tiruchirappalli|N
+IN|Индия|India|Хубли|Hubballi|N
+IN|Индия|India|Майсур|Mysuru|N
+IN|Индия|India|Райпур|Raipur|N
+IN|Индия|India|Салем|Salem|N
+IN|Индия|India|Джаландхар|Jullundur|N
+IN|Индия|India|Бхубанешвар|Bhubaneswar|N
+IN|Индия|India|Кота|Kota|N
+IN|Индия|India|Алигарх|Aligarh|N
+IN|Индия|India|Джамму|Jammu|N
+IN|Индия|India|Морадабад|Moradabad|N
+IN|Индия|India|Мангалор|Mangaluru|N
+IN|Индия|India|Колхапур|Kolhapur|N
+IN|Индия|India|Нандер|Nanded|N
+IN|Индия|India|Каттак|Cuttack|N
+IN|Индия|India|Акола|Akola|N
+IN|Индия|India|Сахаранпур|Saharanpur|N
+IN|Индия|India|Гулбарга|Kalaburagi|N
+IN|Индия|India|Бхагалпур|Bhagalpur|N
+IN|Индия|India|Пондичерри|Puducherry|N
+IN|Индия|India|Лех|Leh|N
+IN|Индия|India|Диспур|Dispur|N
+ID|Индонезия|Indonesia|Джакарта|Jakarta|S
+ID|Индонезия|Indonesia|Сурабая|Surabaya|S
+ID|Индонезия|Indonesia|Бандунг|Bandung|S
+ID|Индонезия|Indonesia|Медан|Medan|N
+ID|Индонезия|Indonesia|Палембанг|Palembang|S
+ID|Индонезия|Indonesia|Семаранг|Semarang|S
+ID|Индонезия|Indonesia|Макасар|Makassar|S
+ID|Индонезия|Indonesia|Бандар-Лампунг|Bandar Lampung|S
+ID|Индонезия|Indonesia|Паданг|Padang|S
+ID|Индонезия|Indonesia|Маланг|Malang|S
+ID|Индонезия|Indonesia|Банджармасин|Bandjarmasin|S
+ID|Индонезия|Indonesia|Суракарта|Surakarta|S
+ID|Индонезия|Indonesia|Банда-Ачех|Banda Aceh|N
+ID|Индонезия|Indonesia|Баликпапан|Balikpapan|S
+ID|Индонезия|Indonesia|Горонтало|Gorontalo|N
+ID|Индонезия|Indonesia|Амбон|Ambon|S
+ID|Индонезия|Indonesia|Купанг|Kupang|S
+ID|Индонезия|Indonesia|Таракан|Tarakan|N
+ID|Индонезия|Indonesia|Тернате|Ternate|N
+ID|Индонезия|Indonesia|Порт-Нумбай|Jayapura|S
+ID|Индонезия|Indonesia|Раба|Raba|S
+ID|Индонезия|Indonesia|Паре-Паре|Parepare|S
+ID|Индонезия|Indonesia|Танджунгпандан|Tanjung Pandan|S
+JO|Иордания|Jordan|Амман|Amman|N
+IQ|Ирак|Iraq|Багдад|Baghdad|N
+IQ|Ирак|Iraq|Мосул|Mosul|N
+IQ|Ирак|Iraq|Басра|Basra|N
+IQ|Ирак|Iraq|Ан-Наджаф|Najaf|N
+IQ|Ирак|Iraq|Киркук|Kirkuk|N
+IR|Иран|Iran|Тегеран|Tehran|N
+IR|Иран|Iran|Мешхед|Mashhad|N
+IR|Иран|Iran|Исфахан|Isfahan|N
+IR|Иран|Iran|Тебриз|Tabriz|N
+IR|Иран|Iran|Шираз|Shiraz|N
+IR|Иран|Iran|Ахваз|Ahvaz|N
+IR|Иран|Iran|Хамадан|Hamadan|N
+IR|Иран|Iran|Йезд|Yazd|N
+IR|Иран|Iran|Бендер-Аббас|Bandar-e-Abbas|N
+IE|Ирландия|Ireland|Дублин|Dublin|N
+IS|Исландия|Iceland|Рейкьявик|Reykjavík|N
+ES|Испания|Spain|Мадрид|Madrid|N
+ES|Испания|Spain|Барселона|Barcelona|N
+ES|Испания|Spain|Севилья|Seville|N
+ES|Испания|Spain|Бильбао|Bilbao|N
+ES|Испания|Spain|Валенсия|Valencia|N
+ES|Испания|Spain|Виго|Vigo|N
+ES|Испания|Spain|Лас-Пальмас-де-Гран-Канария|Las Palmas|N
+ES|Испания|Spain|Кордова|Córdoba|N
+IT|Италия|Italy|Рим|Rome|N
+IT|Италия|Italy|Милан|Milan|N
+IT|Италия|Italy|Неаполь|Naples|N
+IT|Италия|Italy|Турин|Turin|N
+IT|Италия|Italy|Флоренция|Florence|N
+IT|Италия|Italy|Палермо|Palermo|N
+IT|Италия|Italy|Катания|Catania|N
+IT|Италия|Italy|Генуя|Genoa|N
+IT|Италия|Italy|Бари|Bari|N
+IT|Италия|Italy|Болонья|Bologna|N
+IT|Италия|Italy|Кальяри|Cagliari|N
+IT|Италия|Italy|Венеция|Venice|N
+IT|Италия|Italy|Триест|Trieste|N
+IT|Италия|Italy|Перуджа|Perugia|N
+IT|Италия|Italy|Тренто|Trento|N
+IT|Италия|Italy|Анкона|Ancona|N
+IT|Италия|Italy|Катандзаро|Catanzaro|N
+IT|Италия|Italy|Потенца|Potenza|N
+IT|Италия|Italy|Л’Акуила|L'Aquila|N
+IT|Италия|Italy|Кампобассо|Campobasso|N
+IT|Италия|Italy|Аоста|Aosta|N
+YE|Йемен|Yemen|Сана|Sanaa|N
+YE|Йемен|Yemen|Аден|Aden|N
+YE|Йемен|Yemen|Таиз|Taizz|N
+CV|Кабо-Верде|Cabo Verde|Прая|Praia|N
+KZ|Казахстан|Kazakhstan|Астана|Astana|N
+KZ|Казахстан|Kazakhstan|Алма-Ата|Almaty|N
+KZ|Казахстан|Kazakhstan|Шымкент|Shymkent|N
+KZ|Казахстан|Kazakhstan|Караганда|Qaraghandy|N
+KZ|Казахстан|Kazakhstan|Тараз|Taraz|N
+KZ|Казахстан|Kazakhstan|Павлодар|Pavlodar|N
+KZ|Казахстан|Kazakhstan|Усть-Каменогорск|Oskemen|N
+KZ|Казахстан|Kazakhstan|Семей|Semey|N
+KZ|Казахстан|Kazakhstan|Кызылорда|Qyzylorda|N
+KZ|Казахстан|Kazakhstan|Актобе|Aqtobe|N
+KZ|Казахстан|Kazakhstan|Атырау|Atyrau|N
+KZ|Казахстан|Kazakhstan|Экибастуз|Ekibastuz|N
+KZ|Казахстан|Kazakhstan|Рудный|Rudniy|N
+KH|Камбоджа|Cambodia|Пномпень|Phnom Penh|N
+KH|Камбоджа|Cambodia|Баттамбанг|Battambang|N
+KH|Камбоджа|Cambodia|Сиемреап|Siem Reap|N
+CM|Камерун|Cameroon|Яунде|Yaoundé|N
+CM|Камерун|Cameroon|Дуала|Douala|N
+CM|Камерун|Cameroon|Баменда|Bamenda|N
+CM|Камерун|Cameroon|Гаруа|Garoua|N
+CM|Камерун|Cameroon|Маруа|Maroua|N
+CM|Камерун|Cameroon|Эболова|Ebolowa|N
+CA|Канада|Canada|Оттава|Ottawa|N
+CA|Канада|Canada|Торонто|Toronto|N
+CA|Канада|Canada|Монреаль|Montréal|N
+CA|Канада|Canada|Ванкувер|Vancouver|N
+CA|Канада|Canada|Калгари|Calgary|N
+CA|Канада|Canada|Эдмонтон|Edmonton|N
+CA|Канада|Canada|Виннипег|Winnipeg|N
+CA|Канада|Canada|Квебек|Québec|N
+CA|Канада|Canada|Галифакс|Halifax|N
+CA|Канада|Canada|Виктория|Victoria|N
+CA|Канада|Canada|Саскатун|Saskatoon|N
+CA|Канада|Canada|Реджайна|Regina|N
+CA|Канада|Canada|Сент-Джонс|St. John's|N
+CA|Канада|Canada|Тандер-Бей|Thunder Bay|N
+CA|Канада|Canada|Норт-Бей|North Bay|N
+CA|Канада|Canada|Шарлоттаун|Charlottetown|N
+CA|Канада|Canada|Сидней|Sydney|N
+CA|Канада|Canada|Тимминс|Timmins|N
+CA|Канада|Canada|Брандон|Brandon|N
+CA|Канада|Canada|Уайтхорс|Whitehorse|N
+CA|Канада|Canada|Форт-Мак-Мюррей|Fort McMurray|N
+CA|Канада|Canada|Йеллоунайф|Yellowknife|N
+CA|Канада|Canada|Форт-Сент-Джон|Fort St. John|N
+CA|Канада|Canada|Принс-Руперт|Prince Rupert|N
+CA|Канада|Canada|Томпсон|Thompson|N
+CA|Канада|Canada|Лабрадор-Сити|Labrador City|N
+CA|Канада|Canada|Икалуит|Iqaluit|N
+CA|Канада|Canada|Пис-Ривер|Peace River|N
+CA|Канада|Canada|Арвиат|Arviat|N
+CA|Канада|Canada|Иглулик|Igloolik|N
+CA|Канада|Canada|Кеймбридж-Бей|Cambridge Bay|N
+CA|Канада|Canada|Доусон|Dawson City|N
+CA|Канада|Canada|Куглуктук|Kugluktuk|N
+CA|Канада|Canada|Кууджуак|Kuujjuaq|N
+CA|Канада|Canada|Кууджуарапик|Kuujjuarapik|N
+CA|Канада|Canada|Нейн|Nain|N
+CA|Канада|Canada|Черчилл|Churchill|N
+CA|Канада|Canada|Репалс-Бей|Naujaat|N
+CA|Канада|Canada|Талойоак|Taloyoak|N
+CA|Канада|Canada|Арктик-Бей|Arctic Bay|N
+CA|Канада|Canada|Форт-Гуд-Хоп|Fort Good Hope|N
+CA|Канада|Canada|Форт-Смит|Fort Smith|N
+CA|Канада|Canada|Честерфилд-Инлет|Chesterfield Inlet|N
+CA|Канада|Canada|Резольют|Resolute|N
+CA|Канада|Canada|Форт-Северн|Fort Severn|N
+QA|Катар|Qatar|Доха|Doha|N
+KE|Кения|Kenya|Найроби|Nairobi|S
+KE|Кения|Kenya|Момбаса|Mombasa|S
+KE|Кения|Kenya|Элдорет|Eldoret|N
+KE|Кения|Kenya|Меру|Meru|N
+CY|Кипр|Cyprus|Никосия|Nicosia|N
+KG|Киргизия|Kyrgyzstan|Бишкек|Bishkek|N
+KI|Кирибати|Kiribati|Южная Тарава|Tarawa|N
+CN|Китай|China|Пекин|Beijing|N
+CN|Китай|China|Шанхай|Shanghai|N
+CN|Китай|China|Гуанчжоу|Guangzhou|N
+CN|Китай|China|Шэньчжэнь|Shenzhen|N
+CN|Китай|China|Ухань|Wuhan|N
+CN|Китай|China|Тяньцзинь|Tianjin|N
+CN|Китай|China|Чунцин|Chongqing|N
+CN|Китай|China|Шэньян|Shenyeng|N
+CN|Китай|China|Дунгуань|Dongguan|N
+CN|Китай|China|Чэнду|Chengdu|N
+CN|Китай|China|Сиань|Xian|N
+CN|Китай|China|Нанкин|Nanjing|N
+CN|Китай|China|Гуйян|Guiyang|N
+CN|Китай|China|Харбин|Harbin|N
+CN|Китай|China|Урумчи|Ürümqi|N
+CN|Китай|China|Чанчунь|Changchun|N
+CN|Китай|China|Далянь|Dalian|N
+CN|Китай|China|Цзыбо|Zibo|N
+CN|Китай|China|Ханчжоу|Hangzhou|N
+CN|Китай|China|Куньмин|Kunming|N
+CN|Китай|China|Тайюань|Taiyuan|N
+CN|Китай|China|Циндао|Qingdao|N
+CN|Китай|China|Цзинань|Jinan|N
+CN|Китай|China|Чжэнчжоу|Zhengzhou|N
+CN|Китай|China|Фучжоу|Fuzhou|N
+CN|Китай|China|Чанша|Changsha|N
+CN|Китай|China|Ланьчжоу|Lanzhou|N
+CN|Китай|China|Сямэнь|Xiamen|N
+CN|Китай|China|Цзиньси|Jinxi|N
+CN|Китай|China|Шицзячжуан|Shijiazhuang|N
+CN|Китай|China|Гирин|Jilin|N
+CN|Китай|China|Вэньчжоу|Wenzhou|N
+CN|Китай|China|Наньчан|Nanchang|N
+CN|Китай|China|Наньчун|Nanchong|N
+CN|Китай|China|Наньнин|Nanning|N
+CN|Китай|China|Цзаочжуан|Zaozhuang|N
+CN|Китай|China|Яньтай|Yantai|N
+CN|Китай|China|Сюйчжоу|Xuzhou|N
+CN|Китай|China|Линьи|Linyi|N
+CN|Китай|China|Баотоу|Baotou|N
+CN|Китай|China|Хэфэй|Hefei|N
+CN|Китай|China|Сучжоу|Suzhou|N
+CN|Китай|China|Наньян|Nanyang|N
+CN|Китай|China|Нинбо|Ningbo|N
+CN|Китай|China|Уси|Wuxi|N
+CN|Китай|China|Хух-Хото|Hohhot|N
+CN|Китай|China|Дацин|Daqing|N
+CN|Китай|China|Сучжоу|Suzhou|N
+CN|Китай|China|Цицикар|Qiqihar|N
+CN|Китай|China|Аньшань|Anshan|N
+CN|Китай|China|Ханьдань|Handan|N
+CN|Китай|China|Шаньтоу|Shantou|N
+CN|Китай|China|Чжаньцзян|Zhanjiang|N
+CN|Китай|China|Нэйцзян|Neijiang|N
+CN|Китай|China|Цюаньчжоу|Quanzhou|N
+CN|Китай|China|Хуайнань|Huainan|N
+CN|Китай|China|Мяньян|Mianyang|N
+CN|Китай|China|Чифэн|Chifeng|N
+CN|Китай|China|Хуайань|Huaiyin|N
+CN|Китай|China|Тяньшуй|Tianshui|N
+CN|Китай|China|Люпаньшуй|Liupanshui|N
+CN|Китай|China|Юйлинь|Yulin|N
+CN|Китай|China|Анькан|Ankang|N
+CN|Китай|China|Синин|Xining|N
+CN|Китай|China|Цзямусы|Jiamusi|N
+CN|Китай|China|Хэнъян|Hengyang|N
+CN|Китай|China|Баошань|Baoshan|N
+CN|Китай|China|Иньчуань|Yinchuan|N
+CN|Китай|China|Гуйлинь|Guilin|N
+CN|Китай|China|Цзиси|Jixi|N
+CN|Китай|China|Пинсян|Pingxiang|N
+CN|Китай|China|Тунляо|Tongliao|N
+CN|Китай|China|Яркенд|Shache|N
+CN|Китай|China|Юэян|Yueyang|N
+CN|Китай|China|Шаогуань|Shaoguan|N
+CN|Китай|China|Ичжоу|Hami|N
+CN|Китай|China|Кульджа|Yining|N
+CN|Китай|China|Кашгар|Kashgar|N
+CN|Китай|China|Увэй|Wuwei|N
+CN|Китай|China|Учжоу|Wuzhou|N
+CN|Китай|China|Хотан|Hotan|N
+CN|Китай|China|Сичан|Xichang|N
+CN|Китай|China|Улан-Хото|Ulan Hot|N
+CN|Китай|China|Хайлар|Hailar|N
+CN|Китай|China|Чжанъе|Zhangye|N
+CN|Китай|China|Лхаса|Lhasa|N
+CN|Китай|China|Байчэн|Bose|N
+CN|Китай|China|Юйлинь|Yulin|N
+CN|Китай|China|Бэйань|Bei'an|N
+CN|Китай|China|Гэцзю|Gejiu|N
+CN|Китай|China|Цзяюйгуань|Jiayuguan|N
+CN|Китай|China|Алтай|Altay|N
+CN|Китай|China|Дуньхуан|Dunhuang|N
+CN|Китай|China|Шицзуйшань|Shizuishan|N
+CN|Китай|China|Голмуд|Golmud|N
+CN|Китай|China|Хоума|Houma|N
+CN|Китай|China|Шигадзе|Xigaze|N
+CN|Китай|China|Дулан|Dulan|N
+KP|КНДР|North Korea|Пхеньян|Pyongyang|N
+KP|КНДР|North Korea|Вонсан|Wonsan|N
+KP|КНДР|North Korea|Синыйджу|Sinuiju|N
+CO|Колумбия|Colombia|Богота|Bogota|N
+CO|Колумбия|Colombia|Медельин|Medellín|N
+CO|Колумбия|Colombia|Кали|Cali|N
+CO|Колумбия|Colombia|Барранкилья|Barranquilla|N
+CO|Колумбия|Colombia|Картахена|Cartagena|N
+CO|Колумбия|Colombia|Пасто|Pasto|N
+CO|Колумбия|Colombia|Манисалес|Manizales|N
+CO|Колумбия|Colombia|Летисия|Leticia|S
+CO|Колумбия|Colombia|Миту|Mitú|N
+KM|Коморы|Comoros|Морони|Moroni|S
+CG|Конго - Браззавиль|Congo|Браззавиль|Brazzaville|S
+CG|Конго - Браззавиль|Congo|Пуэнт-Нуар|Pointe-Noire|S
+CG|Конго - Браззавиль|Congo|Кайес|Kayes|S
+CD|Конго - Киншаса|Congo (DRC)|Киншаса|Kinshasa|S
+CD|Конго - Киншаса|Congo (DRC)|Лубумбаши|Lubumbashi|S
+CD|Конго - Киншаса|Congo (DRC)|Мбужи-Майи|Mbuji-Mayi|S
+CD|Конго - Киншаса|Congo (DRC)|Кананга|Kananga|S
+CD|Конго - Киншаса|Congo (DRC)|Киквит|Kikwit|S
+CD|Конго - Киншаса|Congo (DRC)|Кисангани|Kisangani|N
+CD|Конго - Киншаса|Congo (DRC)|Колвези|Kolwezi|S
+CD|Конго - Киншаса|Congo (DRC)|Бутембо|Butembo|N
+CD|Конго - Киншаса|Congo (DRC)|Мбандака|Mbandaka|N
+CD|Конго - Киншаса|Congo (DRC)|Матади|Matadi|S
+CD|Конго - Киншаса|Congo (DRC)|Калемие|Kalemie|S
+CD|Конго - Киншаса|Congo (DRC)|Бумба|Bumba|N
+CD|Конго - Киншаса|Congo (DRC)|Гома|Goma|S
+CD|Конго - Киншаса|Congo (DRC)|Бандунду|Bandundu|S
+CD|Конго - Киншаса|Congo (DRC)|Касонго|Kasongo|S
+XK|Косово|Kosovo|Приштина|Pristina|N
+CR|Коста-Рика|Costa Rica|Сан-Хосе|San José|N
+CR|Коста-Рика|Costa Rica|Лимон|Limón|N
+CI|Кот-д’Ивуар|Côte d’Ivoire|Ямусукро|Yamoussoukro|N
+CI|Кот-д’Ивуар|Côte d’Ivoire|Абиджан|Abidjan|N
+CI|Кот-д’Ивуар|Côte d’Ivoire|Буаке|Bouaké|N
+CU|Куба|Cuba|Гавана|Havana|N
+CU|Куба|Cuba|Сантьяго-де-Куба|Santiago de Cuba|N
+KW|Кувейт|Kuwait|Эль-Кувейт|Kuwait City|N
+CW|Кюрасао|Curaçao|Виллемстад|Willemstad|N
+LA|Лаос|Laos|Вьентьян|Vientiane|N
+LV|Латвия|Latvia|Рига|Riga|N
+LS|Лесото|Lesotho|Масеру|Maseru|S
+LR|Либерия|Liberia|Монровия|Monrovia|N
+LB|Ливан|Lebanon|Бейрут|Beirut|N
+LY|Ливия|Libya|Триполи|Tripoli|N
+LY|Ливия|Libya|Бенгази|Banghazi|N
+LY|Ливия|Libya|Мисурата|Misrata|N
+LY|Ливия|Libya|Зуара|Zuwara|N
+LY|Ливия|Libya|Себха|Sabha|N
+LY|Ливия|Libya|Эль-Джауф|Al Jawf|N
+LY|Ливия|Libya|Тмасса|Tmassa|N
+LT|Литва|Lithuania|Вильнюс|Vilnius|N
+LI|Лихтенштейн|Liechtenstein|Вадуц|Vaduz|N
+LU|Люксембург|Luxembourg|Люксембург|Luxembourg|N
+MU|Маврикий|Mauritius|Порт-Луи|Port Louis|S
+MR|Мавритания|Mauritania|Нуакшот|Nouakchott|N
+MR|Мавритания|Mauritania|Нуадибу|Nouadhibou|N
+MR|Мавритания|Mauritania|Атар|Atar|N
+MR|Мавритания|Mauritania|Аюн-эль-Атрус|Ayoun el Atrous|N
+MG|Мадагаскар|Madagascar|Антананариву|Antananarivo|S
+MG|Мадагаскар|Madagascar|Фианаранцуа|Fianarantsoa|S
+MG|Мадагаскар|Madagascar|Махадзанга|Mahajanga|S
+MG|Мадагаскар|Madagascar|Тулиара|Toliara|S
+MG|Мадагаскар|Madagascar|Анциранана|Antsiranana|S
+MO|Макао (САР)|Macao SAR|Макао|Macau|N
+MW|Малави|Malawi|Лилонгве|Lilongwe|S
+MW|Малави|Malawi|Блантайр|Blantyre|S
+MW|Малави|Malawi|Мзузу|Mzuzu|S
+MY|Малайзия|Malaysia|Куала-Лумпур|Kuala Lumpur|N
+MY|Малайзия|Malaysia|Джорджтаун|George Town|N
+MY|Малайзия|Malaysia|Кучинг|Kuching|N
+MY|Малайзия|Malaysia|Путраджая|Putrajaya|N
+ML|Мали|Mali|Бамако|Bamako|N
+ML|Мали|Mali|Сегу|Ségou|N
+ML|Мали|Mali|Гао|Gao|N
+ML|Мали|Mali|Каес|Kayes|N
+ML|Мали|Mali|Томбукту|Timbuktu|N
+ML|Мали|Mali|Дженне|Djenné|N
+MV|Мальдивы|Maldives|Мале|Malé|N
+MT|Мальта|Malta|Валлетта|Valletta|N
+MA|Марокко|Morocco|Рабат|Rabat|N
+MA|Марокко|Morocco|Касабланка|Casablanca|N
+MA|Марокко|Morocco|Фес|Fez|N
+MA|Марокко|Morocco|Марракеш|Marrakesh|N
+MA|Марокко|Morocco|Уджда|Oujda|N
+MA|Марокко|Morocco|Сафи|Safi|N
+MA|Марокко|Morocco|Эль-Аюн|Laayoune|N
+MQ|Мартиника|Martinique|Фор-де-Франс|Fort-de-France|N
+MH|Маршалловы о-ва|Marshall Islands|Маджуро|Majuro|N
+MX|Мексика|Mexico|Мехико|Mexico City|N
+MX|Мексика|Mexico|Гвадалахара|Guadalajara|N
+MX|Мексика|Mexico|Монтеррей|Monterrey|N
+MX|Мексика|Mexico|Пуэбла-де-Сарагоса|Puebla|N
+MX|Мексика|Mexico|Тихуана|Tijuana|N
+MX|Мексика|Mexico|Леон-де-лос-Альдама|León|N
+MX|Мексика|Mexico|Торреон|Torreón|N
+MX|Мексика|Mexico|Сан-Луис-Потоси|San Luis Potosí|N
+MX|Мексика|Mexico|Мерида|Mérida|N
+MX|Мексика|Mexico|Мехикали|Mexicali|N
+MX|Мексика|Mexico|Тампико|Tampico|N
+MX|Мексика|Mexico|Кульякан|Culiacán|N
+MX|Мексика|Mexico|Чиуауа|Chihuahua|N
+MX|Мексика|Mexico|Акапулько|Acapulco|N
+MX|Мексика|Mexico|Эрмосильо|Hermosillo|N
+MX|Мексика|Mexico|Веракрус|Veracruz|N
+MX|Мексика|Mexico|Канкун|Cancún|N
+MX|Мексика|Mexico|Матаморос|Matamoros|N
+MX|Мексика|Mexico|Оахака-де-Хуарес|Oaxaca|N
+MX|Мексика|Mexico|Тустла-Гутьеррес|Tuxtla Gutiérrez|N
+MX|Мексика|Mexico|Масатлан|Mazatlán|N
+MX|Мексика|Mexico|Нуэво-Ларедо|Nuevo Laredo|N
+MX|Мексика|Mexico|Колима|Colima|N
+MX|Мексика|Mexico|Сан-Франсиско-де-Кампече|Campeche|N
+MX|Мексика|Mexico|Ла-Пас|La Paz|N
+MX|Мексика|Mexico|Ногалес|Nogales|N
+MX|Мексика|Mexico|Гуаймас|Guaymas|N
+MZ|Мозамбик|Mozambique|Мапуту|Maputo|S
+MZ|Мозамбик|Mozambique|Бейра|Beira|S
+MZ|Мозамбик|Mozambique|Нампула|Nampula|S
+MZ|Мозамбик|Mozambique|Накала|Nacala|S
+MZ|Мозамбик|Mozambique|Келимане|Quelimane|S
+MZ|Мозамбик|Mozambique|Тете|Tete|S
+MZ|Мозамбик|Mozambique|Шаи-Шаи|Xai-Xai|S
+MZ|Мозамбик|Mozambique|Пемба|Pemba|S
+MD|Молдова|Moldova|Кишинёв|Chișinău|N
+MC|Монако|Monaco|Монако|Monaco|N
+MN|Монголия|Mongolia|Улан-Батор|Ulaanbaatar|N
+MN|Монголия|Mongolia|Эрдэнэт|Erdenet|N
+MN|Монголия|Mongolia|Чойбалсан|Choibalsan|N
+MN|Монголия|Mongolia|Ховд|Dund-Us|N
+MN|Монголия|Mongolia|Даланзадгад|Dalandzadgad|N
+MM|Мьянма (Бирма)|Myanmar|Нейпьидо|Naypyidaw|N
+MM|Мьянма (Бирма)|Myanmar|Янгон|Yangon|N
+MM|Мьянма (Бирма)|Myanmar|Мандалай|Mandalay|N
+MM|Мьянма (Бирма)|Myanmar|Ситуэ|Sittwe|N
+NA|Намибия|Namibia|Виндхук|Windhoek|S
+NA|Намибия|Namibia|Уолфиш-Бей|Walvis Bay|S
+NA|Намибия|Namibia|Свакопмунд|Swakopmund|S
+NA|Намибия|Namibia|Очиваронго|Otjiwarongo|S
+NA|Намибия|Namibia|Хрутфонтейн|Grootfontein|S
+NA|Намибия|Namibia|Китмансхуп|Keetmanshoop|S
+NA|Намибия|Namibia|Людериц|Lüderitz|S
+NP|Непал|Nepal|Катманду|Kathmandu|N
+NE|Нигер|Niger|Ниамей|Niamey|N
+NE|Нигер|Niger|Маради|Niamey|N
+NE|Нигер|Niger|Зиндер|Zinder|N
+NE|Нигер|Niger|Агадес|Agadez|N
+NE|Нигер|Niger|Тахуа|Tahoua|N
+NG|Нигерия|Nigeria|Абуджа|Abuja|N
+NG|Нигерия|Nigeria|Лагос|Lagos|N
+NG|Нигерия|Nigeria|Кано|Kano|N
+NG|Нигерия|Nigeria|Ибадан|Ibadan|N
+NG|Нигерия|Nigeria|Кадуна|Kaduna|N
+NG|Нигерия|Nigeria|Бенин-Сити|Benin City|N
+NG|Нигерия|Nigeria|Порт-Харкорт|Port Harcourt|N
+NG|Нигерия|Nigeria|Огбомошо|Ogbomosho|N
+NG|Нигерия|Nigeria|Майдугури|Maiduguri|N
+NG|Нигерия|Nigeria|Варри|Warri|N
+NG|Нигерия|Nigeria|Сокото|Sokoto|N
+NG|Нигерия|Nigeria|Энугу|Enugu|N
+NG|Нигерия|Nigeria|Макурди|Makurdi|N
+NL|Нидерланды|Netherlands|Амстердам|Amsterdam|N
+NL|Нидерланды|Netherlands|Гаага|The Hague|N
+NI|Никарагуа|Nicaragua|Манагуа|Managua|N
+NZ|Новая Зеландия|New Zealand|Веллингтон|Wellington|S
+NZ|Новая Зеландия|New Zealand|Окленд|Auckland|S
+NZ|Новая Зеландия|New Zealand|Манукау|Manukau|S
+NZ|Новая Зеландия|New Zealand|Крайстчерч|Christchurch|S
+NZ|Новая Зеландия|New Zealand|Гамильтон|Hamilton|S
+NZ|Новая Зеландия|New Zealand|Данидин|Dunedin|S
+NZ|Новая Зеландия|New Zealand|Нейпир|Napier|S
+NZ|Новая Зеландия|New Zealand|Бленем|Blenheim|S
+NC|Новая Каледония|New Caledonia|Нумеа|Nouméa|S
+NO|Норвегия|Norway|Осло|Oslo|N
+NO|Норвегия|Norway|Берген|Bergen|N
+NO|Норвегия|Norway|Тронхейм|Trondheim|N
+NO|Норвегия|Norway|Кристиансанн|Kristiansand|N
+NO|Норвегия|Norway|Тромсё|Tromsø|N
+NO|Норвегия|Norway|Хаммерфест|Hammerfest|N
+IM|о-в Мэн|Isle of Man|Дуглас|Douglas|N
+KY|о-ва Кайман|Cayman Islands|Джорджтаун|George Town|N
+AE|ОАЭ|United Arab Emirates|Абу-Даби|Abu Dhabi|N
+AE|ОАЭ|United Arab Emirates|Дубай|Dubai|N
+OM|Оман|Oman|Маскат|Muscat|N
+PK|Пакистан|Pakistan|Исламабад|Islamabad|N
+PK|Пакистан|Pakistan|Карачи|Karachi|N
+PK|Пакистан|Pakistan|Лахор|Lahore|N
+PK|Пакистан|Pakistan|Мултан|Multan|N
+PK|Пакистан|Pakistan|Гуджранвала|Gujranwala|N
+PK|Пакистан|Pakistan|Хайдарабад|Hyderabad|N
+PK|Пакистан|Pakistan|Пешавар|Peshawar|N
+PK|Пакистан|Pakistan|Кветта|Quetta|N
+PK|Пакистан|Pakistan|Ларкана|Larkana|N
+PW|Палау|Palau|Мелекеок|Melekeok|N
+PS|Палестинские территории|Palestinian Authority|Рамалла|Ramallah|N
+PS|Палестинские территории|Palestinian Authority|Газа|Gaza City|N
+PA|Панама|Panama|Панама|Panama City|N
+PA|Панама|Panama|Давид|David|N
+PG|Папуа — Новая Гвинея|Papua New Guinea|Порт-Морсби|Port Moresby|S
+PG|Папуа — Новая Гвинея|Papua New Guinea|Лаэ|Lae|S
+PG|Папуа — Новая Гвинея|Papua New Guinea|Маунт-Хаген|Mt.  Hagen|S
+PG|Папуа — Новая Гвинея|Papua New Guinea|Горока|Goroka|S
+PG|Папуа — Новая Гвинея|Papua New Guinea|Рабаул|Rabaul|S
+PY|Парагвай|Paraguay|Асунсьон|Asunción|S
+PY|Парагвай|Paraguay|Сьюдад-дель-Эсте|Ciudad del Este|S
+PE|Перу|Peru|Лима|Lima|S
+PE|Перу|Peru|Арекипа|Arequipa|S
+PE|Перу|Peru|Трухильо|Trujillo|S
+PE|Перу|Peru|Икитос|Iquitos|S
+PE|Перу|Peru|Уанкайо|Huancayo|S
+PE|Перу|Peru|Пьюра|Piura|S
+PE|Перу|Peru|Куско|Cusco|S
+PE|Перу|Peru|Чимботе|Chimbote|S
+PE|Перу|Peru|Пукальпа|Pucallpa|S
+PE|Перу|Peru|Такна|Tacna|S
+PE|Перу|Peru|Ика|Ica|S
+PL|Польша|Poland|Варшава|Warsaw|N
+PL|Польша|Poland|Краков|Kraków|N
+PL|Польша|Poland|Гданьск|Gdańsk|N
+PT|Португалия|Portugal|Лиссабон|Lisbon|N
+PT|Португалия|Portugal|Фуншал|Funchal|N
+PT|Португалия|Portugal|Понта-Делгада|Ponta Delgada|N
+PR|Пуэрто-Рико|Puerto Rico|Сан-Хуан|San Juan|N
+KR|Республика Корея|Korea|Сеул|Seoul|N
+KR|Республика Корея|Korea|Пусан|Busan|N
+KR|Республика Корея|Korea|Инчхон|Incheon|N
+KR|Республика Корея|Korea|Тэджон|Daejeon|N
+KR|Республика Корея|Korea|Кванджу|Gwangju|N
+RE|Реюньон|Réunion|Сен-Дени|St.-Denis|S
+RU|Россия|Russia|Москва|Moscow|N
+RU|Россия|Russia|Санкт-Петербург|St.  Petersburg|N
+RU|Россия|Russia|Новосибирск|Novosibirsk|N
+RU|Россия|Russia|Екатеринбург|Yekaterinburg|N
+RU|Россия|Russia|Нижний Новгород|Nizhny Novgorod|N
+RU|Россия|Russia|Самара|Samara|N
+RU|Россия|Russia|Омск|Omsk|N
+RU|Россия|Russia|Казань|Kazan|N
+RU|Россия|Russia|Челябинск|Chelyabinsk|N
+RU|Россия|Russia|Ростов-на-Дону|Rostov|N
+RU|Россия|Russia|Уфа|Ufa|N
+RU|Россия|Russia|Пермь|Perm|N
+RU|Россия|Russia|Волгоград|Volgograd|N
+RU|Россия|Russia|Красноярск|Krasnoyarsk|N
+RU|Россия|Russia|Воронеж|Voronezh|N
+RU|Россия|Russia|Саратов|Saratov|N
+RU|Россия|Russia|Краснодар|Krasnodar|N
+RU|Россия|Russia|Ульяновск|Ulyanovsk|N
+RU|Россия|Russia|Ярославль|Yaroslavl|N
+RU|Россия|Russia|Барнаул|Barnaul|N
+RU|Россия|Russia|Владивосток|Vladivostok|N
+RU|Россия|Russia|Иркутск|Irkutsk|N
+RU|Россия|Russia|Хабаровск|Khabarovsk|N
+RU|Россия|Russia|Оренбург|Orenburg|N
+RU|Россия|Russia|Новокузнецк|Novokuznetsk|N
+RU|Россия|Russia|Томск|Tomsk|N
+RU|Россия|Russia|Рязань|Ryazan|N
+RU|Россия|Russia|Тюмень|Tyumen|N
+RU|Россия|Russia|Пенза|Penza|N
+RU|Россия|Russia|Астрахань|Astrakhan|N
+RU|Россия|Russia|Кемерово|Kemerovo|N
+RU|Россия|Russia|Киров|Kirov|N
+RU|Россия|Russia|Калининград|Kaliningrad|N
+RU|Россия|Russia|Брянск|Bryansk|N
+RU|Россия|Russia|Магнитогорск|Magnitogorsk|N
+RU|Россия|Russia|Тверь|Tver|N
+RU|Россия|Russia|Сургут|Surgut|N
+RU|Россия|Russia|Нижний Тагил|Nizhny Tagil|N
+RU|Россия|Russia|Севастополь|Sevastopol|N
+RU|Россия|Russia|Ставрополь|Stavropol|N
+RU|Россия|Russia|Улан-Удэ|Ulan-Ude|N
+RU|Россия|Russia|Архангельск|Archangel|N
+RU|Россия|Russia|Сочи|Sochi|N
+RU|Россия|Russia|Смоленск|Smolensk|N
+RU|Россия|Russia|Мурманск|Murmansk|N
+RU|Россия|Russia|Чита|Chita|N
+RU|Россия|Russia|Нальчик|Nalchik|N
+RU|Россия|Russia|Вологда|Vologda|N
+RU|Россия|Russia|Петрозаводск|Petrozavodsk|N
+RU|Россия|Russia|Братск|Bratsk|N
+RU|Россия|Russia|Ангарск|Angarsk|N
+RU|Россия|Russia|Якутск|Yakutsk|N
+RU|Россия|Russia|Грозный|Grozny|N
+RU|Россия|Russia|Благовещенск|Blagoveshchensk|N
+RU|Россия|Russia|Псков|Pskov|N
+RU|Россия|Russia|Петропавловск-Камчатский|Petropavlovsk-Kamchatsky|N
+RU|Россия|Russia|Южно-Сахалинск|Yuzhno Sakhalinsk|N
+RU|Россия|Russia|Абакан|Abakan|N
+RU|Россия|Russia|Норильск|Norilsk|N
+RU|Россия|Russia|Кызыл|Kyzyl|N
+RU|Россия|Russia|Усть-Илимск|Ust-Ilimsk|N
+RU|Россия|Russia|Магадан|Magadan|N
+RU|Россия|Russia|Воркута|Vorkuta|N
+RU|Россия|Russia|Мирный|Mirny|N
+RU|Россия|Russia|Оха|Okha|N
+RU|Россия|Russia|Ленск|Lensk|N
+RU|Россия|Russia|Алдан|Aldan|N
+RU|Россия|Russia|Анадырь|Anadyr|N
+RU|Россия|Russia|Усть-Нера|Ust-Nera|N
+RU|Россия|Russia|Дальнегорск|Dalnegorsk|N
+RU|Россия|Russia|Тикси|Tiksi|N
+RU|Россия|Russia|Охотск|Okhotsk|N
+RU|Россия|Russia|Батагай|Batagay|N
+RU|Россия|Russia|Палана|Palana|N
+RU|Россия|Russia|Букачача|Bukachacha|N
+RU|Россия|Russia|Угольные Копи|Ugolnye Kopi|N
+RU|Россия|Russia|Жиганск|Zhigansk|N
+RU|Россия|Russia|Хатанга|Khatanga|N
+RU|Россия|Russia|Чокурдах|Chokurdakh|N
+RU|Россия|Russia|Диксон|Dikson|N
+RU|Россия|Russia|Нижнеянск|Nizhneyansk|N
+RU|Россия|Russia|Амбарчик|Ambarchik|N
+RW|Руанда|Rwanda|Кигали|Kigali|S
+RO|Румыния|Romania|Бухарест|Bucharest|N
+RO|Румыния|Romania|Яссы|Iași|N
+RO|Румыния|Romania|Констанца|Constanța|N
+SV|Сальвадор|El Salvador|Сан-Сальвадор|San Salvador|N
+WS|Самоа|Samoa|Апиа|Apia|S
+SM|Сан-Марино|San Marino|Сан-Марино|San Marino|N
+ST|Сан-Томе и Принсипи|São Tomé & Príncipe|Сан-Томе|São Tomé|N
+SA|Саудовская Аравия|Saudi Arabia|Эр-Рияд|Riyadh|N
+SA|Саудовская Аравия|Saudi Arabia|Джидда|Jeddah|N
+SA|Саудовская Аравия|Saudi Arabia|Мекка|Makkah|N
+SA|Саудовская Аравия|Saudi Arabia|Медина|Medina|N
+SA|Саудовская Аравия|Saudi Arabia|Табук|Tabuk|N
+MK|Северная Македония|North Macedonia|Скопье|Skopje|N
+SC|Сейшельские о-ва|Seychelles|Виктория|Victoria|S
+SN|Сенегал|Senegal|Дакар|Dakar|N
+SN|Сенегал|Senegal|Каолак|Kaolack|N
+SN|Сенегал|Senegal|Каэди|Kaédi|N
+VC|Сент-Винсент и Гренадины|St. Vincent & Grenadines|Кингстаун|Kingstown|N
+KN|Сент-Китс и Невис|St. Kitts & Nevis|Бастер|Basseterre|N
+LC|Сент-Люсия|St. Lucia|Кастри|Castries|N
+RS|Сербия|Serbia|Белград|Belgrade|N
+RS|Сербия|Serbia|Нови-Сад|Novi Sad|N
+SG|Сингапур|Singapore|Сингапур|Singapore|N
+SY|Сирия|Syria|Дамаск|Damascus|N
+SY|Сирия|Syria|Алеппо|Aleppo|N
+SK|Словакия|Slovakia|Братислава|Bratislava|N
+SI|Словения|Slovenia|Любляна|Ljubljana|N
+US|Соединенные Штаты|United States|Вашингтон|Washington DC|N
+US|Соединенные Штаты|United States|Нью-Йорк|New York|N
+US|Соединенные Штаты|United States|Лос-Анджелес|Los Angeles|N
+US|Соединенные Штаты|United States|Чикаго|Chicago|N
+US|Соединенные Штаты|United States|Майами|Miami|N
+US|Соединенные Штаты|United States|Филадельфия|Philadelphia|N
+US|Соединенные Штаты|United States|Даллас|Dallas|N
+US|Соединенные Штаты|United States|Атланта|Atlanta|N
+US|Соединенные Штаты|United States|Бостон|Boston|N
+US|Соединенные Штаты|United States|Хьюстон|Houston|N
+US|Соединенные Штаты|United States|Детройт|Detroit|N
+US|Соединенные Штаты|United States|Финикс|Phoenix|N
+US|Соединенные Штаты|United States|Сан-Франциско|San Francisco|N
+US|Соединенные Штаты|United States|Сиэтл|Seattle|N
+US|Соединенные Штаты|United States|Сан-Диего|San Diego|N
+US|Соединенные Штаты|United States|Миннеаполис|Minneapolis|N
+US|Соединенные Штаты|United States|Тампа|Tampa|N
+US|Соединенные Штаты|United States|Денвер|Denver|N
+US|Соединенные Штаты|United States|Балтимор|Baltimore|N
+US|Соединенные Штаты|United States|Сент-Луис|St. Louis|N
+US|Соединенные Штаты|United States|Кливленд|Cleveland|N
+US|Соединенные Штаты|United States|Портленд|Portland|N
+US|Соединенные Штаты|United States|Питтсбург|Pittsburgh|N
+US|Соединенные Штаты|United States|Лас-Вегас|Las Vegas|N
+US|Соединенные Штаты|United States|Сан-Бернардино|San Bernardino|N
+US|Соединенные Штаты|United States|Сан-Хосе|San Jose|N
+US|Соединенные Штаты|United States|Цинциннати|Cincinnati|N
+US|Соединенные Штаты|United States|Сакраменто|Sacramento|N
+US|Соединенные Штаты|United States|Сан-Антонио|San Antonio|N
+US|Соединенные Штаты|United States|Канзас-Сити|Kansas City|N
+US|Соединенные Штаты|United States|Форт-Уэрт|Ft.  Worth|N
+US|Соединенные Штаты|United States|Индианаполис|Indianapolis|N
+US|Соединенные Штаты|United States|Милуоки|Milwaukee|N
+US|Соединенные Штаты|United States|Орландо|Orlando|N
+US|Соединенные Штаты|United States|Роли|Raleigh|N
+US|Соединенные Штаты|United States|Остин|Austin|N
+US|Соединенные Штаты|United States|Мемфис|Memphis|N
+US|Соединенные Штаты|United States|Норфолк|Norfolk|N
+US|Соединенные Штаты|United States|Бриджпорт|Bridgeport|N
+US|Соединенные Штаты|United States|Буффало|Buffalo|N
+US|Соединенные Штаты|United States|Джэксонвилл|Jacksonville|N
+US|Соединенные Штаты|United States|Солт-Лейк-Сити|Salt Lake City|N
+US|Соединенные Штаты|United States|Талса|Tulsa|N
+US|Соединенные Штаты|United States|Ричмонд|Richmond|N
+US|Соединенные Штаты|United States|Альбукерке|Albuquerque|N
+US|Соединенные Штаты|United States|Омаха|Omaha|N
+US|Соединенные Штаты|United States|Нашвилл|Nashville|N
+US|Соединенные Штаты|United States|Тусон|Tucson|N
+US|Соединенные Штаты|United States|Оклахома-Сити|Oklahoma City|N
+US|Соединенные Штаты|United States|Гонолулу|Honolulu|N
+US|Соединенные Штаты|United States|Новый Орлеан|New Orleans|N
+US|Соединенные Штаты|United States|Рочестер|Rochester|N
+US|Соединенные Штаты|United States|Эль-Пасо|El Paso|N
+US|Соединенные Штаты|United States|Сент-Пол|St.  Paul|N
+US|Соединенные Штаты|United States|Сиракьюс|Syracuse|N
+US|Соединенные Штаты|United States|Ноксвилл|Knoxville|N
+US|Соединенные Штаты|United States|Фресно|Fresno|N
+US|Соединенные Штаты|United States|Ванкувер|Vancouver|N
+US|Соединенные Штаты|United States|Колорадо-Спрингс|Colorado Springs|N
+US|Соединенные Штаты|United States|Ларедо|Laredo|N
+US|Соединенные Штаты|United States|Батон-Руж|Baton Rouge|N
+US|Соединенные Штаты|United States|Колумбия|Columbia|N
+US|Соединенные Штаты|United States|Де-Мойн|Des Moines|N
+US|Соединенные Штаты|United States|Спокан|Spokane|N
+US|Соединенные Штаты|United States|Бойсе|Boise|N
+US|Соединенные Штаты|United States|Рино|Reno|N
+US|Соединенные Штаты|United States|Корпус-Кристи|Corpus Christi|N
+US|Соединенные Штаты|United States|Анкоридж|Anchorage|N
+US|Соединенные Штаты|United States|Джэксон|Jackson|N
+US|Соединенные Штаты|United States|Шривпорт|Shreveport|N
+US|Соединенные Штаты|United States|Сейлем|Salem|N
+US|Соединенные Штаты|United States|Таллахасси|Tallahassee|N
+US|Соединенные Штаты|United States|Монтгомери|Montgomery|N
+US|Соединенные Штаты|United States|Амарилло|Amarillo|N
+US|Соединенные Штаты|United States|Санта-Барбара|Santa Barbara|N
+US|Соединенные Штаты|United States|Саванна|Savannah|N
+US|Соединенные Штаты|United States|Фарго|Fargo|N
+US|Соединенные Штаты|United States|Уилмингтон|Wilmington|N
+US|Соединенные Штаты|United States|Олимпия|Olympia|N
+US|Соединенные Штаты|United States|Су-Фолс|Sioux Falls|N
+US|Соединенные Штаты|United States|Топика|Topeka|N
+US|Соединенные Штаты|United States|Чарлстон|Charleston|N
+US|Соединенные Штаты|United States|Биллингс|Billings|N
+US|Соединенные Штаты|United States|Бёрлингтон|Burlington|N
+US|Соединенные Штаты|United States|Санта-Фе|Santa Fe|N
+US|Соединенные Штаты|United States|Су-Сент-Мари|Sault Ste. Marie|N
+US|Соединенные Штаты|United States|Шайенн|Cheyenne|N
+US|Соединенные Штаты|United States|Мизула|Missoula|N
+US|Соединенные Штаты|United States|Грейт-Фолс|Great Falls|N
+US|Соединенные Штаты|United States|Флагстафф|Flagstaff|N
+US|Соединенные Штаты|United States|Бисмарк|Bismarck|N
+US|Соединенные Штаты|United States|Каспер|Casper|N
+US|Соединенные Штаты|United States|Фэрбанкс|Fairbanks|N
+US|Соединенные Штаты|United States|Хило|Hilo|N
+US|Соединенные Штаты|United States|Юрика|Eureka|N
+US|Соединенные Штаты|United States|Майнот|Minot|N
+US|Соединенные Штаты|United States|Хелена|Helena|N
+US|Соединенные Штаты|United States|Джуно|Juneau|N
+US|Соединенные Штаты|United States|Огаста|Augusta|N
+US|Соединенные Штаты|United States|Элко|Elko|N
+US|Соединенные Штаты|United States|Интернешнл-Фоллс|International Falls|N
+US|Соединенные Штаты|United States|Пирр|Pierre|N
+US|Соединенные Штаты|United States|Кадьяк|Kodiak|N
+US|Соединенные Штаты|United States|Ситка|Sitka|N
+US|Соединенные Штаты|United States|Бетел|Bethel|N
+US|Соединенные Штаты|United States|Барроу|Utqiaġvik|N
+US|Соединенные Штаты|United States|Валдиз|Valdez|N
+US|Соединенные Штаты|United States|Ном|Nome|N
+US|Соединенные Штаты|United States|Прадхо-Бей|Prudhoe Bay|N
+US|Соединенные Штаты|United States|Пойнт-Хоуп|Point Hope|N
+US|Соединенные Штаты|United States|Колд-Бей|Cold Bay|N
+SB|Соломоновы о-ва|Solomon Islands|Хониара|Honiara|S
+SO|Сомали|Somalia|Могадишо|Mogadishu|N
+SD|Судан|Sudan|Хартум|Khartoum|N
+SD|Судан|Sudan|Омдурман|Omdurman|N
+SD|Судан|Sudan|Порт-Судан|Port Sudan|N
+SD|Судан|Sudan|Кассала|Kassala|N
+SD|Судан|Sudan|Эль-Обейд|Al-Ubayyid|N
+SD|Судан|Sudan|Ньяла|Nyala|N
+SD|Судан|Sudan|Эль-Фашир|El Fasher|N
+SD|Судан|Sudan|Эль-Генейна|Geneina|N
+SD|Судан|Sudan|Донгола|Dongola|N
+SR|Суринам|Suriname|Парамарибо|Paramaribo|N
+SR|Суринам|Suriname|Коттика|Cottica|N
+SL|Сьерра-Леоне|Sierra Leone|Фритаун|Freetown|N
+TJ|Таджикистан|Tajikistan|Душанбе|Dushanbe|N
+TH|Таиланд|Thailand|Бангкок|Bangkok|N
+TH|Таиланд|Thailand|Чиангмай|Chiang Mai|N
+TH|Таиланд|Thailand|Накхонратчасима|Nakhon Ratchasima|N
+TH|Таиланд|Thailand|Сураттхани|Surat Thani|N
+TW|Тайвань|Taiwan|Тайбэй|Taipei|N
+TW|Тайвань|Taiwan|Гаосюн|Kaohsiung|N
+TW|Тайвань|Taiwan|Тайчжун|Taichung|N
+TZ|Танзания|Tanzania|Дар-эс-Салам|Dar es Salaam|S
+TZ|Танзания|Tanzania|Мванза|Mwanza|S
+TZ|Танзания|Tanzania|Занзибар|Zanzibar|S
+TZ|Танзания|Tanzania|Аруша|Arusha|S
+TZ|Танзания|Tanzania|Мбея|Mbeya|S
+TZ|Танзания|Tanzania|Морогоро|Morogoro|S
+TZ|Танзания|Tanzania|Додома|Dodoma|S
+TC|Тёркс и Кайкос|Turks & Caicos Islands|Коберн-Таун|Grand Turk|N
+TG|Того|Togo|Ломе|Lomé|N
+TG|Того|Togo|Атакпаме|Atakpamé|N
+TO|Тонга|Tonga|Нукуалофа|Nuku'alofa|S
+TT|Тринидад и Тобаго|Trinidad & Tobago|Порт-оф-Спейн|Port-of-Spain|N
+TV|Тувалу|Tuvalu|Фунафути|Funafuti|S
+TN|Тунис|Tunisia|Тунис|Tunis|N
+TN|Тунис|Tunisia|Сус|Sousse|N
+TM|Туркменистан|Turkmenistan|Ашхабад|Ashgabat|N
+TM|Туркменистан|Turkmenistan|Туркменабад|Türkmenabat|N
+TM|Туркменистан|Turkmenistan|Мары|Mary|N
+TM|Туркменистан|Turkmenistan|Туркменбашы|Türkmenbaşy|N
+TR|Турция|Türkiye|Анкара|Ankara|N
+TR|Турция|Türkiye|Стамбул|Istanbul|N
+TR|Турция|Türkiye|Измир|İzmir|N
+TR|Турция|Türkiye|Бурса|Bursa|N
+TR|Турция|Türkiye|Адана|Adana|N
+TR|Турция|Türkiye|Конья|Konya|N
+TR|Турция|Türkiye|Самсун|Samsun|N
+UG|Уганда|Uganda|Кампала|Kampala|N
+UG|Уганда|Uganda|Мбале|Mbale|N
+UG|Уганда|Uganda|Джинджа|Jinja|N
+UG|Уганда|Uganda|Аруа|Arua|N
+UG|Уганда|Uganda|Гулу|Gulu|N
+UG|Уганда|Uganda|Мбарара|Mbarara|S
+UG|Уганда|Uganda|Бомбо|Bombo|N
+UG|Уганда|Uganda|Масака|Masaka|S
+UG|Уганда|Uganda|Форт-Портал|Fort Portal|N
+UG|Уганда|Uganda|Морото|Moroto|N
+UZ|Узбекистан|Uzbekistan|Ташкент|Tashkent|N
+UZ|Узбекистан|Uzbekistan|Самарканд|Samarkand|N
+UZ|Узбекистан|Uzbekistan|Андижан|Andijan|N
+UZ|Узбекистан|Uzbekistan|Бухара|Bukhara|N
+UZ|Узбекистан|Uzbekistan|Нукус|Nukus|N
+UA|Украина|Ukraine|Киев|Kyiv|N
+UA|Украина|Ukraine|Харьков|Kharkiv|N
+UA|Украина|Ukraine|Днепр|Dnipro|N
+UA|Украина|Ukraine|Одесса|Odessa|N
+UA|Украина|Ukraine|Донецк|Donetsk|N
+UA|Украина|Ukraine|Львов|Lviv|N
+UA|Украина|Ukraine|Житомир|Zhytomyr|N
+UY|Уругвай|Uruguay|Монтевидео|Montevideo|S
+UY|Уругвай|Uruguay|Дурасно|Durazno|S
+FM|Федеративные Штаты Микронезии|Micronesia|Паликир|Palikir|N
+FJ|Фиджи|Fiji|Сува|Suva|S
+PH|Филиппины|Philippines|Манила|Manila|N
+PH|Филиппины|Philippines|Давао|Davao|N
+PH|Филиппины|Philippines|Генерал-Сантос|General Santos|N
+PH|Филиппины|Philippines|Себу|Cebu|N
+PH|Филиппины|Philippines|Замбоанга|Zamboanga|N
+PH|Филиппины|Philippines|Багио|Baguio|N
+PH|Филиппины|Philippines|Илоило|Iloilo|N
+PH|Филиппины|Philippines|Лаоаг|Laoag|N
+FI|Финляндия|Finland|Хельсинки|Helsinki|N
+FI|Финляндия|Finland|Тампере|Tampere|N
+FI|Финляндия|Finland|Вааса|Vaasa|N
+FI|Финляндия|Finland|Рованиеми|Rovaniemi|N
+FK|Фолклендские о-ва|Falkland Islands|Порт-Стэнли|Stanley|S
+FR|Франция|France|Париж|Paris|N
+FR|Франция|France|Лион|Lyon|N
+FR|Франция|France|Марсель|Marseille|N
+FR|Франция|France|Лилль|Lille|N
+FR|Франция|France|Тулуза|Toulouse|N
+FR|Франция|France|Бордо|Bordeaux|N
+FR|Франция|France|Руан|Rouen|N
+FR|Франция|France|Страсбург|Strasbourg|N
+FR|Франция|France|Нант|Nantes|N
+FR|Франция|France|Монпелье|Montpellier|N
+FR|Франция|France|Нанси|Nancy|N
+FR|Франция|France|Гавр|Le Havre|N
+FR|Франция|France|Клермон-Ферран|Clermont-Ferrand|N
+FR|Франция|France|Орлеан|Orléans|N
+FR|Франция|France|Ренн|Rennes|N
+FR|Франция|France|Реймс|Reims|N
+FR|Франция|France|Кан|Caen|N
+FR|Франция|France|Дижон|Dijon|N
+FR|Франция|France|Лимож|Limoges|N
+FR|Франция|France|Амьен|Amiens|N
+FR|Франция|France|Безансон|Besançon|N
+FR|Франция|France|Пуатье|Poitier|N
+FR|Франция|France|Аяччо|Ajaccio|N
+GF|Французская Гвиана|French Guiana|Кайенна|Cayenne|N
+GF|Французская Гвиана|French Guiana|Сен-Лоран-дю-Марони|Saint-Laurent-du-Maroni|N
+PF|Французская Полинезия|French Polynesia|Папеэте|Papeete|S
+HR|Хорватия|Croatia|Загреб|Zagreb|N
+CF|Центрально-Африканская Республика|Central African Republic|Банги|Bangui|N
+CF|Центрально-Африканская Республика|Central African Republic|Бамбари|Bambari|N
+CF|Центрально-Африканская Республика|Central African Republic|Обо|Obo|N
+CF|Центрально-Африканская Республика|Central African Republic|Нделе|N'Délé|N
+TD|Чад|Chad|Нджамена|N'Djamena|N
+TD|Чад|Chad|Абеше|Abéché|N
+TD|Чад|Chad|Мунду|Moundou|N
+ME|Черногория|Montenegro|Подгорица|Podgorica|N
+CZ|Чехия|Czechia|Прага|Prague|N
+CL|Чили|Chile|Сантьяго|Santiago|S
+CL|Чили|Chile|Консепсьон|Concepción|S
+CL|Чили|Chile|Вальпараисо|Valparaíso|S
+CL|Чили|Chile|Антофагаста|Antofagasta|S
+CL|Чили|Chile|Икике|Iquique|S
+CL|Чили|Chile|Арика|Arica|S
+CL|Чили|Chile|Пуэрто-Монт|Puerto Montt|S
+CL|Чили|Chile|Вальдивия|Valdivia|S
+CL|Чили|Chile|Ла-Серена|La Serena|S
+CL|Чили|Chile|Лос-Анхелес|Los Angeles|S
+CL|Чили|Chile|Копьяпо|Copiapó|S
+CL|Чили|Chile|Пунта-Аренас|Punta Arenas|S
+CL|Чили|Chile|Койайке|Coihaique|S
+CH|Швейцария|Switzerland|Берн|Bern|N
+CH|Швейцария|Switzerland|Женева|Geneva|N
+CH|Швейцария|Switzerland|Цюрих|Zürich|N
+SE|Швеция|Sweden|Стокгольм|Stockholm|N
+SE|Швеция|Sweden|Мальмё|Malmö|N
+SE|Швеция|Sweden|Сундсвалль|Sundsvall|N
+SE|Швеция|Sweden|Лулео|Luleå|N
+SJ|Шпицберген и Ян-Майен|Svalbard & Jan Mayen|Лонгйир|Longyearbyen|N
+LK|Шри-Ланка|Sri Lanka|Коломбо|Colombo|N
+LK|Шри-Ланка|Sri Lanka|Шри-Джаяварденепура-Котте|Sri Jayawardenepura Kotte|N
+LK|Шри-Ланка|Sri Lanka|Канди|Kandy|N
+EC|Эквадор|Ecuador|Кито|Quito|S
+EC|Эквадор|Ecuador|Гуаякиль|Guayaquil|S
+EC|Эквадор|Ecuador|Куэнка|Cuenca|S
+EC|Эквадор|Ecuador|Санта-Круз|Santa Cruz|S
+GQ|Экваториальная Гвинея|Equatorial Guinea|Малабо|Malabo|N
+ER|Эритрея|Eritrea|Асмэра|Asmara|N
+ER|Эритрея|Eritrea|Асэб|Assab|N
+SZ|Эсватини|Eswatini|Мбабане|Mbabane|S
+SZ|Эсватини|Eswatini|Лобамба|Lobamba|S
+EE|Эстония|Estonia|Таллин|Tallinn|N
+ET|Эфиопия|Ethiopia|Аддис-Абеба|Addis Ababa|N
+ET|Эфиопия|Ethiopia|Дыре-Дауа|Dire Dawa|N
+ET|Эфиопия|Ethiopia|Бахр-Дар|Bahir Dar|N
+ET|Эфиопия|Ethiopia|Гондэр|Gondar|N
+ET|Эфиопия|Ethiopia|Мэкэле|Mekele|N
+ZA|Южно-Африканская Республика|South Africa|Претория|Pretoria|S
+ZA|Южно-Африканская Республика|South Africa|Йоханнесбург|Johannesburg|S
+ZA|Южно-Африканская Республика|South Africa|Кейптаун|Cape Town|S
+ZA|Южно-Африканская Республика|South Africa|Блумфонтейн|Bloemfontein|S
+ZA|Южно-Африканская Республика|South Africa|Дурбан|Durban|S
+ZA|Южно-Африканская Республика|South Africa|Порт-Элизабет|Port Elizabeth|S
+ZA|Южно-Африканская Республика|South Africa|Велком|Welkom|S
+ZA|Южно-Африканская Республика|South Africa|Ист-Лондон|East London|S
+ZA|Южно-Африканская Республика|South Africa|Джордж|George|S
+ZA|Южно-Африканская Республика|South Africa|Вустер|Worcester|S
+ZA|Южно-Африканская Республика|South Africa|Апингтон|Upington|S
+ZA|Южно-Африканская Республика|South Africa|Мидделбург|Middelburg|S
+ZA|Южно-Африканская Республика|South Africa|Спрингбок|Springbok|S
+SS|Южный Судан|South Sudan|Джуба|Juba|N
+SS|Южный Судан|South Sudan|Малакаль|Malakal|N
+SS|Южный Судан|South Sudan|Вау|Wau|N
+JM|Ямайка|Jamaica|Кингстон|Kingston|N
+JP|Япония|Japan|Токио|Tokyo|N
+JP|Япония|Japan|Осака|Ōsaka|N
+JP|Япония|Japan|Нагоя|Nagoya|N
+JP|Япония|Japan|Фукуока|Fukuoka|N
+JP|Япония|Japan|Саппоро|Sapporo|N
+JP|Япония|Japan|Сендай|Sendai|N
+JP|Япония|Japan|Хиросима|Hiroshima|N
+JP|Япония|Japan|Киото|Kyoto|N
+JP|Япония|Japan|Наха|Naha|N
+JP|Япония|Japan|Нагано|Nagano|N
+JP|Япония|Japan|Мацуяма|Matsuyama|N
+JP|Япония|Japan|Нагасаки|Nagasaki|N
+JP|Япония|Japan|Гифу|Gifu|N
+JP|Япония|Japan|Коти|Kōchi|N
+JP|Япония|Japan|Миядзаки|Miyazaki|N
+JP|Япония|Japan|Хакодате|Hakodate|N
+JP|Япония|Japan|Кусиро|Kushiro|N
+JP|Япония|Japan|Саката|Sakata|N

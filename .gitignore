@@ -1,4 +1,8 @@
 *.log
+/Online/*.sqlite*
+/.audio-tools/
+/Art/Audio/Preview/
+/Art/Audio/__pycache__/
 /.verify*/
 /.obsidian/workspace*.json
 /.obsidian/cache/

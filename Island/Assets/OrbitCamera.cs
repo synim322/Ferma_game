@@ -7,7 +7,7 @@ public partial class Garden {
     bool orbiting, waitForRelease;
     Vector2 previousPointer;
     readonly List<Renderer> cover=new();
-    bool PanelOpen=>studio||map||inventory;
+    bool PanelOpen=>islandPanel!=Panel.None||studio||map||inventory||building;
 
     void SetupOrbit(){
         aim=Quaternion.Euler(pitch,yaw,0);
@@ -39,9 +39,11 @@ public partial class Garden {
         }
     }
     void OnApplicationFocus(bool focused){
+        if(!focused)CancelCapture();
         if(!focused && !test){EndOrbit();waitForRelease=true;}
     }
     void OnDisable(){
+        CancelCapture();
         EndOrbit();
         foreach(var r in cover)if(r)r.forceRenderingOff=false;
     }
@@ -66,8 +68,8 @@ public partial class Garden {
             if(delta.sqrMagnitude<.0001f && !test && Cursor.lockState!=CursorLockMode.Locked)
                 delta=pos-previousPointer;
             previousPointer=pos;
-            yaw=Mathf.Repeat(yaw+delta.x*.23f,360);
-            pitch=Mathf.Clamp(pitch-delta.y*.19f,9,72);
+            yaw=Mathf.Repeat(yaw+delta.x*.23f*sensitivity,360);
+            pitch=Mathf.Clamp(pitch-delta.y*.19f*sensitivity,9,72);
         }
         if(m!=null){
             float scroll=m.scroll.y.ReadValue();
@@ -81,7 +83,14 @@ public partial class Garden {
         }
     }
     void LateUpdate(){
-        if(room==null)return;
+        if(room==null || room.Server)return;
+        SkyTick();
+        if(tour!=null){TourCamera();return;}
+        if(waveOpen)return;
+        UpdateHand();
+        if(InMenu){PreviewCamera();return;}
+        if(insideCabin){CabinCamera();return;}
+        if(building){BuildCamera();return;}
         Transform me=heroes[room.Host?0:1];
         if(PanelOpen)EndOrbit();
         float dt=Time.unscaledDeltaTime;
@@ -95,6 +104,7 @@ public partial class Garden {
         view.transform.SetPositionAndRotation(focus+back*arm,aim);
         Ray ray=new Ray(focus,back);
         foreach(var r in cover){
+            if(!r || !r.gameObject.activeInHierarchy)continue;
             Bounds b=r.bounds;
             b.Expand(.32f);
             r.forceRenderingOff=b.IntersectRay(ray,out float d) && d<arm+.1f;

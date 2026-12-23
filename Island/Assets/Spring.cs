@@ -7,14 +7,13 @@ public partial class Garden {
     float answer,arm=7;
     Vector3 focus,velocity;
     Quaternion aim=Quaternion.Euler(27,0,0);
-    readonly Vector3[] last=new Vector3[2];
-    readonly float[] stride=new float[2];
+    readonly Vector3[] last=new Vector3[AvatarSlots];
+    readonly float[] stride=new float[AvatarSlots];
     readonly string[] sources={"Цветок","Гриб","Ручей","Дерево","Колокольчики"};
     Vector3 Avoid(Vector3 p){
-        foreach(var s in new[]{plot,pet}){
-            Vector3 diff=p-s.position;
-            if(diff.magnitude<.88f)p=s.position+diff.normalized*.88f;
-        }
+        if(!room.LegacyGarden)return p;
+        p=Outside(p,plot.position,.88f);
+        p=Outside(p,pet.position,.88f);
         var d=p-desk.position;
         if(Mathf.Abs(d.x)<2.13f && Mathf.Abs(d.z)<.84f){
             if(2.13f-Mathf.Abs(d.x)<.84f-Mathf.Abs(d.z))p.x=desk.position.x+Mathf.Sign(d.x)*2.13f;
@@ -22,34 +21,60 @@ public partial class Garden {
         }
         return p;
     }
-    void Walk(int i,bool dance,float pulse){
-        var t=heroes[i];
-        float step=Vector3.Distance(last[i],t.position);
-        last[i]=t.position;
-        float moving=Mathf.Clamp01(step/Mathf.Max(.001f,Time.deltaTime)/3.2f);
-        stride[i]+=step*3.4f;
-        float swing=moving*Mathf.Sin(stride[i]);
-        for(int s=0;s<2;s++){
-            float side=s==0?-1:1;
-            var shoe=t.Find("Shoe"+s);var hand=t.Find("Hand"+s);
-            shoe.localPosition=new Vector3(.17f*side,.15f+.17f*Mathf.Max(0,swing*side),.05f+swing*side*.24f);
-            hand.localPosition=new Vector3(side*(dance?.48f:.36f),dance?.87f+.22f*pulse:.58f,-side*swing*.26f);
-            hand.localRotation=Quaternion.Euler(-side*swing*54,0,dance?side*48:0);
+    readonly Animation[] performers=new Animation[AvatarSlots];
+    readonly string[] currentClip=new string[AvatarSlots];
+    void DressPlayers(){
+        System.Array.Resize(ref heroes,AvatarSlots);
+        for(int i=0;i<2;i++)DressPlayer(i);
+    }
+    void DressPlayer(int i){
+        var prefab=Resources.Load<GameObject>("Musician");
+        var clips=Resources.LoadAll<AnimationClip>("Musician");
+        var root=heroes[i];
+        foreach(Transform piece in root)piece.gameObject.SetActive(false);
+        var model=Instantiate(prefab,root,false);
+        outfits[i]=new Wardrobe(model);
+        Wear(i,i);
+        var animation=performers[i]=model.GetComponent<Animation>() ?? model.AddComponent<Animation>();
+        animation.playAutomatically=false;
+        animation.cullingType=AnimationCullingType.AlwaysAnimate;
+        foreach(var clip in clips){
+            if(clip.name.StartsWith("__"))continue;
+            if(!animation.GetClip(clip.name))animation.AddClip(clip,clip.name);
+            animation[clip.name].wrapMode=WrapMode.Loop;
         }
-        t.localScale=new Vector3(1,1+Mathf.Abs(swing)*.06f+pulse*(dance?.17f:.018f),1);
+        last[i]=root.position;
+        animation.Play("Idle");
+    }
+    void Walk(int i,bool dance){
+        var actor=heroes[i];
+        float speed=Vector3.Distance(last[i],actor.position)/Mathf.Max(.001f,Time.deltaTime);
+        last[i]=actor.position;
+        if(!actor.gameObject.activeInHierarchy){currentClip[i]=null;stride[i]=0;return;}
+        stride[i]=Mathf.Lerp(stride[i],Mathf.Min(7,speed),1-Mathf.Exp(-16*Time.deltaTime));
+        float pace=stride[i];
+        string clip=pace>4.65f?"Run":pace>.35f?"Walk":dance?"Dance":"Idle";
+        var anim=performers[i];
+        if(currentClip[i]!=clip){
+            anim.CrossFade(clip,.13f);
+            currentClip[i]=clip;
+            if(clip=="Dance")anim[clip].normalizedTime=(float)((sound.Position%2)/2);
+        }
+        anim[clip].speed=clip=="Walk"?Mathf.Clamp(pace/1.6f,.8f,2.4f):
+            clip=="Run"?Mathf.Clamp(pace/2.95f,1.3f,2.35f):clip=="Dance"?anim[clip].length*room.Tempo/120f:1;
     }
     void SpringUpdate(Transform me,float pulse){
-        Walk(0,(room.Host?mood:room.OtherMood)>0,pulse);
-        Walk(1,(room.Host?room.OtherMood:mood)>0,pulse);
+        Walk(0,(room.Host?mood:room.OtherMood)>0);
+        Walk(1,(room.Host?room.OtherMood:mood)>0);
         void Check(Transform t,int id,float range){
             float d=Vector3.Distance(me.position,t.position);
             if(d<range && (near<0 || d<Vector3.Distance(me.position,spots[near].position)))near=id;
         }
         // Only compare against the original four when the regions overlap.
-        Check(plot,4,1.8f);
-        if(Vector3.Distance(me.position,desk.position)<2.3f)near=5;
-        if(Vector3.Distance(me.position,pet.position)<1.86f)near=6;
-        int bar=IslandRoom.Tick%4;
+        if(room.LegacyGarden)Check(plot,4,1.8f);
+        if(room.LegacyGarden && Vector3.Distance(me.position,desk.position)<2.3f)near=5;
+        if(room.LegacyGarden && Vector3.Distance(me.position,pet.position)<1.86f)near=6;
+        int bar=sound.BarIndex;
         bool active=(room.Current&0x6000000)!=0 && sound.Solo<0;
         for(int i=0;i<5;i++){
             bool plays=(room.Current&(1<<(4*i+bar)))!=0 && (sound.Solo>=0?sound.Solo==i:(sound.Muted&(1<<i))==0);
@@ -66,8 +91,7 @@ public partial class Garden {
             g.localRotation=Quaternion.Euler(press*delta.z*115,0,Mathf.Sin(Time.time*1.7f+g.position.x)*11-press*delta.x*115);
             g.localScale=new Vector3(1,1-press*.7f+(active?.3f*pulse:0),1);
         }
-        plant.gameObject.SetActive(room.ReadyAt>0);
-        plant.localScale=Vector3.one*(.15f+.85f*Mathf.Clamp01(1-room.Remaining/24f))*(1+.08f*pulse);
+        UpdateBeds(pulse);
         answer-=Time.deltaTime;
         var pos=pet.position;pos.y=(active?.24f:0)*pulse+(answer>0?.25f:0)*Mathf.Abs(Mathf.Sin(Time.time*8));pet.position=pos;
         Vector3 towards=me.position-pos;towards.y=0;
@@ -75,28 +99,26 @@ public partial class Garden {
     }
     string Prompt(){
         if(near>=7)return "E   "+Track[near-7]+(((room.Collected&(32<<(near-7)))==0)?"   /   Собрать":"   /   Послушать");
-        if(near==4)return room.ReadyAt==0?"E    Посадить колокольчики":room.Remaining>0?"До цветения   ·   "+room.Remaining+" с":"E    Собрать партию колокольчиков";
+        if(IslandRoom.IsBed(near))return CropHint(near);
         if(near==5)return "E    Студия у воды    /    Открыть пульт";
         if(near==6)return "E    Моти    /    Сыграть вместе";
-        return near<0?"WASD   Идти     Shift   Бежать     ПКМ   Камера     E   Действие     I   Звуки":
+        return near<0?null:
             "E    "+(((room.Collected>>near)&1)==0?"Собрать":"Послушать")+"    ·    "+titles[near];
     }
     void Interact(){
-        if(near>=7)Discover(near-7);
-        else if(near<4)Collect();
-        else if(near==4){
-            if(room.ReadyAt==0)room.Act(IslandRoom.Sow);
-            else if(room.Remaining==0){ room.Act(IslandRoom.Harvest); sound.Hear(4,room.Next); }
-        }else if(near==5)studio=true;
-        else {answer=2.5f; mood=2.5f; sound.Hear(4,1<<24,IslandRoom.Tick%4);}
+        if(IslandRoom.IsBed(near))Tend(near);
+        else if(near>=7)Discover(near-7);
+        else if(near==2)Collect();
+        else if(near==5)studio=true;
+        else {answer=2.5f; mood=2.5f; sound.Hear(4,1<<24,sound.BarIndex);}
     }
     void TapeDeck(float width){
-        float x=width/2-304;
-        Fill(new Rect(x,26,608,64),ink);
+        float x=width/2-574;
+        Fill(new Rect(x,0,608,64),ink);
         for(int i=0;i<2;i++){
             float left=x+304*i;
             bool occupied=room.Tapes[i]>=0;
-            Rect save=new Rect(left+8,34,168,48), swap=new Rect(left+180,34,116,48);
+            Rect save=new Rect(left+8,10,168,44), swap=new Rect(left+180,10,116,44);
             Fill(save,colors[i+2]);
             bool confirm=confirmTape==i && Time.unscaledTime<confirmUntil;
             if(Label(save,confirm?"Перезаписать?":(i==0?"A":"B")+"   /   Записать",17,ink,true)){
@@ -112,13 +134,16 @@ public partial class Garden {
     void Collection(float w,float h){
         float x=w/2-350,y=h/2-255;
         Fill(new Rect(x,y,700,565),ink);
-        Label(new Rect(x,y+13,700,50),"Звуки острова    /    I — закрыть",24,paper);
+        if(MenuButton(new Rect(x+24,y+12,315,48),"Партии",!libraryPads))libraryPads=false;
+        if(MenuButton(new Rect(x+353,y+12,323,48),"Коллекция   /   "+IslandRoom.PadCount+" звуков",libraryPads))libraryPads=true;
+        if(libraryPads){Pads(x,y);return;}
         for(int i=0;i<5;i++){
             var r=new Rect(x+24,y+75+i*65,652,53);
             bool open=(room.Collected&(1<<i))!=0;
-            Fill(r,open?colors[i]:new Color(.23f,.25f,.37f));
-            string hint=i==4?"Посади цветок на грядке за грибом":"Найди на острове  /  "+sources[i];
-            if(Label(r,open?titles[i]+"      ·      "+variants[i*2]+"   /   "+variants[i*2+1]:hint,19,open?ink:paper,open))sound.Hear(i,room.Next);
+            Fill(r,panel);Stripe(r,open?colors[i]:trackBed);
+            string hint=IslandRoom.IsBed(i)?"Посади и полей   /   "+sources[i]:"Найди на острове  /  "+sources[i];
+            if(open)WaveMark(r.x+18,r.center.y,.85f,colors[i]);
+            if(Label(r,open?titles[i]+"      ·      "+variants[i*2]+"   /   "+variants[i*2+1]:hint,18,open?paper:secondary,open))sound.Hear(i,room.Next);
         }
         for(int i=0;i<2;i++){
             float top=y+399+i*56;

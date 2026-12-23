@@ -105,7 +105,7 @@ public static partial class IslandBuild {
     [MenuItem("Island/Build Windows")]
     public static void BuildExisting(){
         AudioChecks.Run();
-        PlayerSettings.bundleVersion="0.5.0";
+        PlayerSettings.bundleVersion="0.21.0";
         AssetDatabase.SaveAssets();
         var report=BuildPipeline.BuildPlayer(new[]{"Assets/Scenes/Spring.unity"},"Builds/Windows/IslandJam.exe",BuildTarget.StandaloneWindows64,BuildOptions.None);
         if(report.summary.result!=BuildResult.Succeeded)throw new System.Exception("Player build failed");

@@ -1,0 +1,2252 @@
+{
+  "skills": {
+    "agents": {
+      "commit": "0b96c4747da23706eb3dcd1a305f3424417d3c10",
+      "computedHash": "5f54e97ca02de0d9d6b3e86c088d727160985479c2156b7c3240f1e6a71a67f2",
+      "skillPath": "agents/SKILL.md",
+      "source": "elevenlabs/skills",
+      "sourceType": "github"
+    },
+    "ai-behavior-trees-utility-ai": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "cf907aa8e339ca034ebd30a868148f7fa678dd3058f17636002772835612724a",
+      "skillPath": "skills/disciplines/ai-behavior-trees-utility-ai/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "audio-design": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "25322f6d81b0eb243bcfe2c890252cb6fc986481ed1ff6995dfb9c0dc31ea2d6",
+      "skillPath": "skills/disciplines/audio-design/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "bevy-ecs": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "70faf5242c916aeaeaf27a72b6a09360deeb2ccf9cc830d0bdf58be10c0c08ba",
+      "skillPath": "skills/other-engines/bevy-ecs/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "blender-3d-asset-generation": {
+      "commit": "00221bb0a8ffcb8eb577daf5ddf9e8d8edcdbc98",
+      "computedHash": "b8e1c196c45592851f83b6096e96daedf72519f5b65887ec9d6863bfab891c83",
+      "skillPath": "skills/blender-3d-asset-generation/SKILL.md",
+      "source": "lovecatisgood-sudo/3d-asset-generation-blender-unity-game-development-skills",
+      "sourceType": "github"
+    },
+    "camera-systems": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "8e251db4188a58d83ac25712bd1ef84193563835c7728096f8d91b8dd00f2817",
+      "skillPath": "skills/disciplines/camera-systems/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "card-game": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "736cee13df6815c77e8792029789967531e9f82e5ddea6c8c6cd59e53dcd1977",
+      "skillPath": "skills/genres/card-game/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "cavecrew": {
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "55bbb33aeafb1281bb668a9f1372823ab04713b57de4a1f27e39cb84c8cfac63",
+      "skillPath": "skills/cavecrew/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github"
+    },
+    "caveman": {
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "b51af74aacdadbc3c2d6bb79f05db58dc521854b87f7ffabd48faf286a81ed31",
+      "skillPath": "skills/caveman/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github"
+    },
+    "caveman-commit": {
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "2c1472fb59eedd3cfba0b6512dc470a00287343ade421db55c21a6fb52afbe86",
+      "skillPath": "skills/caveman-commit/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github"
+    },
+    "caveman-compress": {
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "fe66a5fe14b80da85b027dcefccf5618aa5cf84ec2c21b7b1e454c489618c259",
+      "skillPath": "skills/caveman-compress/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github"
+    },
+    "caveman-discover": {
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "6f0f9bc37b6c5c8c7944a57f6e671ff3b6e58a9ca7ef1557a93b19645a5f1191",
+      "skillPath": "skills/caveman-discover/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github"
+    },
+    "caveman-evidence-review": {
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "cd258392c713b9cf77d2dd92f1a407a7dccaa54ced28c92192e67d76a0cfe9c6",
+      "skillPath": "skills/caveman-evidence-review/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github"
+    },
+    "caveman-explore": {
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "c92c60cb115fbb81d7ffae57d6568681e21fc4076bfa32ab913cb42acee8debd",
+      "skillPath": "skills/caveman-explore/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github"
+    },
+    "caveman-help": {
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "6a3e3d37fa03b4aa0622a6aec14446a243619c1539ad419e065dc8b1cd70aacd",
+      "skillPath": "skills/caveman-help/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github"
+    },
+    "caveman-learn": {
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "77e417b4715bd0763897b70ea529d4363845cff02a222a44aa2a3b5ed19d08bb",
+      "skillPath": "skills/caveman-learn/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github"
+    },
+    "caveman-manage": {
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "2dd0ef43e4a5412913967513a494c2db2219fa34630378730409205f3a0b883a",
+      "skillPath": "skills/caveman-manage/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github"
+    },
+    "caveman-optimize": {
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "dc5eb46a2918c7250a069b1bcda3c5f385715801d42c317c251ba5208ccd685e",
+      "skillPath": "skills/caveman-optimize/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github"
+    },
+    "caveman-review": {
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "c55908f8ee0dca0e59690e939dfd4a877bd9361897ae5fced096274a77509154",
+      "skillPath": "skills/caveman-review/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github"
+    },
+    "caveman-setup": {
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "e0fe84073dee9da687de4b1fc27a5bd06601c2bfb9bcb71121e60e55f32ac7e4",
+      "skillPath": "skills/caveman-setup/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github"
+    },
+    "caveman-stats": {
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "d251db3bb634d4359fd378ff0e09df17681cf304929bcc3b88d3a25553c32ba2",
+      "skillPath": "skills/caveman-stats/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github"
+    },
+    "create-game-assets": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "5cd1533c1c73bc90f133de95316046542e20ff29291cacb6e6641d00ad9cd933",
+      "skillPath": "skills/disciplines/create-game-assets/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "defold-core": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "af13f263557282377295b662f707e7d0384d94262f235464b8f8cc787778eea6",
+      "skillPath": "skills/other-engines/defold-core/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "dialogue-systems": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "00f31a16985f8952a3d7b5008f4244a30ec420c81e5dc8aa3701529d235ab045",
+      "skillPath": "skills/disciplines/dialogue-systems/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "dubbing": {
+      "commit": "0b96c4747da23706eb3dcd1a305f3424417d3c10",
+      "computedHash": "8a42a3477eea6306159cbda4533dc2efade97fb485d7d2b7f59ab4a5ad5d6515",
+      "skillPath": "dubbing/SKILL.md",
+      "source": "elevenlabs/skills",
+      "sourceType": "github"
+    },
+    "ebitengine-game": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "c6698622c31a9358dea4217a1aa22ac2f43ffb04c373f1f8c16193c7a5384293",
+      "skillPath": "skills/ebitengine/ebitengine-game/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "fps-shooter": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "b3e440060bbbeb1a3b0a6fc3b9db8e12acdeaaab99d436427ba1a9d93bc826e1",
+      "skillPath": "skills/genres/fps-shooter/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "game-ai": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "f8e19076e9f79447fc94b553c656d15e8461e21d896e7d22b53c45a18c6e6bc6",
+      "skillPath": "skills/disciplines/game-ai/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "game-docs": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "d1bbdebee0ecef2ef564f5de012ba747be3f4ec3ea15b5fa80d64f85a06003dd",
+      "skillPath": "skills/workflows/game-docs/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "game-feel": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "46e1d4adef01ae2b63aa69ca6faa41d1830da3088a04f6655eeb1bc29e6c7cb2",
+      "skillPath": "skills/disciplines/game-feel/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "game-jam": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "99e57f023f3edabe57ef29a101aabe761a698f263e256898880e728559d965d9",
+      "skillPath": "skills/workflows/game-jam/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "game-loop": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "531ba20223af67043fd1f603e1c0f529923b722581dce9484522c004a6f40340",
+      "skillPath": "skills/workflows/game-loop/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "game-ui-ux": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "0fb4cfd34e6781c2c87e1756f2ddf6e6374d498edffb288cbb195fea04fee39f",
+      "skillPath": "skills/disciplines/game-ui-ux/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "game-visuals": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "b20e36f0b1843471873bd8f64bb85989d5ba5c55001750a9fd138454216d822b",
+      "skillPath": "skills/disciplines/game-visuals/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "godot-2d-movement": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "cb9f9e9112066ee990eef3db1fe0e0b27cb46abf4b06a984e3c3689464088d12",
+      "skillPath": "skills/godot/godot-2d-movement/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "godot-3d-essentials": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "cdc9017c459af2884135383ce69a76eddd1100c9708bce087976664d6f418c4a",
+      "skillPath": "skills/godot/godot-3d-essentials/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "godot-animation": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "a57e32bbffee7f58e9ad38dd3466fc9c66852080a1e804d2acbff40936965f48",
+      "skillPath": "skills/godot/godot-animation/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "godot-audio": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "0832c2d145b07a4a889a35b69a872a920f1b80e8f4386fe12feb381914b680db",
+      "skillPath": "skills/godot/godot-audio/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "godot-csharp": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "22a38711b34a7b3e81874dd144f3899aaa0d917ccd0b7703ec493e9bd79adc0e",
+      "skillPath": "skills/godot/godot-csharp/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "godot-export": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "eb1c817f5dce59ba735926630d249fb0f2cbb72d6c4e48d8928a77d9a8e5aebd",
+      "skillPath": "skills/godot/godot-export/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "godot-gdscript": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "ceef46876e8a080866d1207f52c4311c3e0982a89ad302d3135563465f90a81b",
+      "skillPath": "skills/godot/godot-gdscript/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "godot-gdscript-headless-testing": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "bb7a9a2c93501b7f8ff21c8f0f89d0973531453f33aa5e1806c28a67336480ea",
+      "skillPath": "skills/godot/godot-gdscript-headless-testing/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "godot-multiplayer": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "27311d3eacb01d34b642c50aa9e38b9f602bb539bb77ba90440502d8c36f4613",
+      "skillPath": "skills/godot/godot-multiplayer/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "godot-nodes-scenes": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "38d02a9856d59255aa735ff2208479921a0c5759fb983b6eba86013214f9d162",
+      "skillPath": "skills/godot/godot-nodes-scenes/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "godot-physics": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "4ae8bf1c0a898fc19fee4ccaea24ac3e355c5f2b27d3d6a93d7ba8e6ff616e56",
+      "skillPath": "skills/godot/godot-physics/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "godot-resources": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "55f2fffffc0af56f72269fab1b5a4d3f59569839dbe439b9123837374883a805",
+      "skillPath": "skills/godot/godot-resources/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "godot-shaders": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "5f244f6dbb5524fdf189c1fc04a372e67b2596f318253f233cb777e959875712",
+      "skillPath": "skills/godot/godot-shaders/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "godot-signals-groups": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "7ea63814a3236deb2dccfa6cc70dead000479c713230968c98b07a700ea1e742",
+      "skillPath": "skills/godot/godot-signals-groups/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "godot-tilemap": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "c0fa5a6582ca1d096bbf62547563d1fe10d0e0979ae3ec30195ddeabe58c06d4",
+      "skillPath": "skills/godot/godot-tilemap/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "godot-ui-control": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "3c389606b5f71e0bf5c639c156a7a53fb1c3ce958eb30ed8939e656273192f01",
+      "skillPath": "skills/godot/godot-ui-control/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "input-systems": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "cd3ba91871c053ef9847837024f83eb9153d3d44af8f830bb77b74a714da502e",
+      "skillPath": "skills/disciplines/input-systems/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "investigate-first": {
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "129b1eba6d106c1d095baefd30578c6303b93119fcd21bd5583ebd34592f3acc",
+      "skillPath": "skills/investigate-first/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github"
+    },
+    "itch-publish": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "dbf1b6bda595410978437f4e9f7d971b4321cb95b325e45563c0e7c6fbfd64dc",
+      "skillPath": "skills/workflows/itch-publish/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "lean-build": {
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "aee8fbb86c5e1e5066089293423f71dd6a87ab37486c360cd4488ef2fe96c7a7",
+      "skillPath": "skills/lean-build/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github"
+    },
+    "level-design": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "1b1b4eb134384bf6a4b11e5084e4376d17b4dc07d3315e285e3a4fdb219a0f66",
+      "skillPath": "skills/disciplines/level-design/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "love2d-core": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "67a2affd3579db5c446ac03411ddf1f4121839b3896a3cbc609ac21106bbe21e",
+      "skillPath": "skills/other-engines/love2d-core/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "megacave": {
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "d38301dd11ffdbf9c876cb5a15ff245a31fe7806a29f7800e7fbe44fc306fd62",
+      "skillPath": "skills/megacave/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github"
+    },
+    "migration": {
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "e7c6efc84ff8f85d0242e7f29f51c09fd333c294cc3123ef8ee4b2aca2a93192",
+      "skillPath": "skills/migration/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github"
+    },
+    "music": {
+      "commit": "0b96c4747da23706eb3dcd1a305f3424417d3c10",
+      "computedHash": "252f4fe93239b860c871429e949b184819c86c24065ba19fc02e080cddf175be",
+      "skillPath": "music/SKILL.md",
+      "source": "elevenlabs/skills",
+      "sourceType": "github"
+    },
+    "onboarding": {
+      "commit": "0b96c4747da23706eb3dcd1a305f3424417d3c10",
+      "computedHash": "0d119f0575e5b6f50528af2d0284cfbd0786935ccb130ad279b47ae3ea9d5a3d",
+      "skillPath": "onboarding/SKILL.md",
+      "source": "elevenlabs/skills",
+      "sourceType": "github"
+    },
+    "performance-optimization": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "a879f5955e9513726289759e6c79b888c733ceafbe0a3f94c4297812ef16949c",
+      "skillPath": "skills/disciplines/performance-optimization/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "phaser-arcade-physics": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "5c62837c5caf96d395da12b777a109ee0072aece758bfa0feb2b3bb59ace6d70",
+      "skillPath": "skills/web-engines/phaser-arcade-physics/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "phaser-core": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "ec117f69d8bcbab5de857a32a74d8d02852d031cbd99f7f72b25d4e352c40519",
+      "skillPath": "skills/web-engines/phaser-core/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "physics-tuning": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "0fa871a891dffab28e1a04e55e9f9f3caadfebfe143cc431f0b36faeb70bbd10",
+      "skillPath": "skills/disciplines/physics-tuning/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "pixijs-rendering": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "8da9274cb11fa51ea1fc226d5228b1396bd33bc212501e355a58e4a81f18bbdc",
+      "skillPath": "skills/web-engines/pixijs-rendering/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "platformer": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "4d7e13c50dcb40767dbdc6962cb83be1073c0d7165de6bae99932f9ccdb968c5",
+      "skillPath": "skills/genres/platformer/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "procedural-gen": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "84fecf286eb1f2931424e1516a909e309afab3f09fcbec0012193864b881ad8d",
+      "skillPath": "skills/disciplines/procedural-gen/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "prototype-fast": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "ca07acbc3da4584d9dec4fb17a74b75ef1981fd782ed410a01ed42138580ce0d",
+      "skillPath": "skills/workflows/prototype-fast/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "puzzle": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "8487e630e06625a42cf805e72f30446731b7e2dc497c5eff9815be26d3d77a54",
+      "skillPath": "skills/genres/puzzle/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "pygame-core": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "ec1a9e03011f4d0d0f4b0986f19b48abfce595c10568c36321e90246d6f38766",
+      "skillPath": "skills/other-engines/pygame-core/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "realtime": {
+      "commit": "0b96c4747da23706eb3dcd1a305f3424417d3c10",
+      "computedHash": "cf603d5ee74312bbb29e058faeef8f3cc0321b1189b9d21d165a7a52b0e33bcd",
+      "skillPath": "realtime/SKILL.md",
+      "source": "elevenlabs/skills",
+      "sourceType": "github"
+    },
+    "roblox-characters": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "aa547e3cbeaea5b8e8cf77caeb816cd6e49acdc73133314457660ea44314c115",
+      "skillPath": "skills/other-engines/roblox-characters/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "roblox-datastores": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "a39cba04989c03c60e9dc92448901b0966eb20ab1f208034d9881e172b7a1559",
+      "skillPath": "skills/other-engines/roblox-datastores/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "roblox-luau": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "eefceb8e01889889b46d2bcbb8bedf69abcde8e46a2e2e726b0f79579452d057",
+      "skillPath": "skills/other-engines/roblox-luau/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "roblox-networking": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "e141b56454b6438b840a3907a8bd948691042be5c658f6ec5abd9feb6652bb17",
+      "skillPath": "skills/other-engines/roblox-networking/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "roblox-physics": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "6960fdef892ca11bc9bc0ea8033f014ceed0334767e6a8be6099958a60036943",
+      "skillPath": "skills/other-engines/roblox-physics/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "roblox-simulator-economy": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "8b6532ff3d75b7122075466ef7268333564418db6fbd8d5adedbc4907b1948f3",
+      "skillPath": "skills/other-engines/roblox-simulator-economy/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "roblox-studio-workflow": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "aa61600d775b335bd9b6bc5440588950fce4e9d5c41ccdd427a680b761f80e81",
+      "skillPath": "skills/other-engines/roblox-studio-workflow/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "roblox-ui": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "338359488025e1dbb6f01fe77cc5dc37b86f687173f88372267a19d44a1f577f",
+      "skillPath": "skills/other-engines/roblox-ui/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "roguelike": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "3499ea41d885ca8d526095fda4777f5b110276a9c55ecb752f9db1867df1b2af",
+      "skillPath": "skills/genres/roguelike/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "router": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "74096a49ec371c600fd3c65486eb9d075b87a685e9c879a6778538c05b801356",
+      "skillPath": "router/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "rpg": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "7ae3719463b4854c81bafd55e1f981ce5af87937849786e92b20ba90664c9399",
+      "skillPath": "skills/genres/rpg/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "safe-refactor": {
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "709db1dfde3fe3baa362ecdb3f1f3c0be27587358242737dfa4ca82a23744269",
+      "skillPath": "skills/safe-refactor/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github"
+    },
+    "save-systems": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "3ec5ef2052ef8b189a7c4ba8e16c807430a2cf8ece9b1de2a4ffce3a0239f43f",
+      "skillPath": "skills/disciplines/save-systems/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "scenario": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "4757409a2de308a7a86daea171e3ed0cc2dea88be7c366006ced2a3edfc72d56",
+      "skillPath": "skills/scenario/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-3d": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "ad9e0828fa4a93585212a7fb6d9cf96e66255c960407e83ac3cae44ae592bf27",
+      "skillPath": "skills/scenario-3d/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-3d-worlds": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "9a2d3d5dd1d5b1464421e1d50aff62ecec0ef9d5213b81fe3b20ad0a964a93a2",
+      "skillPath": "skills/scenario-3d-worlds/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-3dsmax-animation-rigging": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "b8cfa78ecf2c9433ef34233a5988910831303cc1ab6aff9e998a3fce7c15f0ec",
+      "skillPath": "skills/dcc/3dsmax/scenario-3dsmax-animation-rigging/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-3dsmax-archviz": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "cf80f6ca2b9ce42a23fb4de0da011c39473e1cb7405f6c121b867916fe51d554",
+      "skillPath": "skills/dcc/3dsmax/scenario-3dsmax-archviz/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-3dsmax-expert": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "d7d2a5b57ec369144ffc8dc9500cf3cb2fbb8c6f5e083d3dc585c10256e4e9c0",
+      "skillPath": "skills/dcc/3dsmax/scenario-3dsmax-expert/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-3dsmax-fx": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "0f7e769caf4a8c05b62883695b621b3923ed5d2cd309dee2915db7b8c1980fd4",
+      "skillPath": "skills/dcc/3dsmax/scenario-3dsmax-fx/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-3dsmax-game-assets": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "c94acb45e31a236775933793fdd010306891bb175b0f4f0ba0979b2dfd49f88e",
+      "skillPath": "skills/dcc/3dsmax/scenario-3dsmax-game-assets/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-3dsmax-generation": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "62a790fb8e108deaf1362811fcaaf6c752070750730eaa116d7a832f37629e72",
+      "skillPath": "skills/dcc/3dsmax/scenario-3dsmax-generation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-3dsmax-lighting-rendering": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "3128b325d841a18993cf923f613ce2d63918b9bfc117700be38e64b054194400",
+      "skillPath": "skills/dcc/3dsmax/scenario-3dsmax-lighting-rendering/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-3dsmax-materials": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "d6e4c32e652f5d83c8fa74a68ae698aaa715c4a5b2aa83b965937011bfe50c1c",
+      "skillPath": "skills/dcc/3dsmax/scenario-3dsmax-materials/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-3dsmax-modeling": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "037d65980d3de184f923a0703ac012bc9cd50ee420f08185b047fd4e989fbec7",
+      "skillPath": "skills/dcc/3dsmax/scenario-3dsmax-modeling/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-3dsmax-scene": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "c2dca20f5a691e28179dc51b03f443d06ff6ad7198ee64c7166ab8f2a04f8774",
+      "skillPath": "skills/dcc/3dsmax/scenario-3dsmax-scene/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-3dsmax-scripting": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "ee0782c32bcce4bbaaeb50a92557045f712bd530358b0a18b48ae3ca3477bdbc",
+      "skillPath": "skills/dcc/3dsmax/scenario-3dsmax-scripting/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-3dsmax-uv-baking": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "d08c2cd149311910cdb3529399758ae58ea313ec6e32adfa866fe8954e3a759c",
+      "skillPath": "skills/dcc/3dsmax/scenario-3dsmax-uv-baking/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-ace-step": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "9c5c72df0f498ad8ecd2e79524db63837f6e0bb920911679338d50bb3d98a625",
+      "skillPath": "skills/scenario-ace-step/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-ad-variants": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "5bd97f5d1377cc460b2f2462729fe2ecc9a59f652d6e1b9ed7389bf16676b5b3",
+      "skillPath": "skills/scenario-ad-variants/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-admin-analytics": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "07826de7c08db9d6967c6b6f4ddb2e9023927d3c63e758cf25b2bc1702846bc7",
+      "skillPath": "skills/scenario-admin-analytics/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-after-effects-3d": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "bc1c8dfc2b00469fbf93142e43bf6ba6aa4aad69c75a7b2c2b77a238e8b7a52c",
+      "skillPath": "skills/dcc/after-effects/scenario-after-effects-3d/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-after-effects-animation": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "3946c0827770153e69b814cbc9eaf5070cf4f825bf2ed5691e45ffe8561716d1",
+      "skillPath": "skills/dcc/after-effects/scenario-after-effects-animation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-after-effects-character-rigging": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "e964d2b719ecf51deadaa0e52af4f15e5f45cf10a8c905b0fe5312e34a91ab85",
+      "skillPath": "skills/dcc/after-effects/scenario-after-effects-character-rigging/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-after-effects-color-delivery": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "b0a7d6ba762f6380d3449d16b6f629c5349189face3cff5e831c4dcb9b791e31",
+      "skillPath": "skills/dcc/after-effects/scenario-after-effects-color-delivery/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-after-effects-compositing": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "409b12cdcddf4dd870f790b34016bcc2042dfce526bf32c0afe0614c324e5718",
+      "skillPath": "skills/dcc/after-effects/scenario-after-effects-compositing/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-after-effects-expert": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "6d460df2b67776ad9ded0ff1a43b9e76e65705eb198fc922cc21a81eff3cb5f5",
+      "skillPath": "skills/dcc/after-effects/scenario-after-effects-expert/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-after-effects-expressions": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "04c33bf6c268465ef644bc6681130882c12dbf98ecbae99838e3792b6bcd0b2e",
+      "skillPath": "skills/dcc/after-effects/scenario-after-effects-expressions/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-after-effects-motion-production": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "6b0bb0bc28c883529e54d6e2f046c5c2ca63c7b79736286d27573e9bfe5bc6b4",
+      "skillPath": "skills/dcc/after-effects/scenario-after-effects-motion-production/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-after-effects-project": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "d7d29801017d401547b6e584bf750c985132f7d3c42ef9c1c0f09708e1322fff",
+      "skillPath": "skills/dcc/after-effects/scenario-after-effects-project/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-after-effects-scripting": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "75156077018121fc121d832303c29534e438f9312031d3229f2e265c28c14d8f",
+      "skillPath": "skills/dcc/after-effects/scenario-after-effects-scripting/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-after-effects-shape-layers": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "886de03e79aa1e04646e2850b3e0cac96c0174a7bc3f181e4d9e2d03ed9bc0f3",
+      "skillPath": "skills/dcc/after-effects/scenario-after-effects-shape-layers/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-after-effects-tracking": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "171b5a9f8ee7830e9247c2217f80e7c858cf8fd65d4d254ec6c38fd0a4c1a47e",
+      "skillPath": "skills/dcc/after-effects/scenario-after-effects-tracking/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-after-effects-typography": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "fec5cfc5d44650ab1ce7ae5815fa0eb369cf97480d20b9b70c97c620a469b4a1",
+      "skillPath": "skills/dcc/after-effects/scenario-after-effects-typography/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-after-effects-vfx": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "9186080fd3285616b4f7528c490f07f6bd7cecc1ea43c15499b69fc12e0ffbd9",
+      "skillPath": "skills/dcc/after-effects/scenario-after-effects-vfx/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-asset-analysis": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "b085669c3edc939055015c7418d5d5d2b8047953a4854bb5fbac77f2db34d997",
+      "skillPath": "skills/scenario-asset-analysis/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-audio": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "17d1b3b1fc9ddf56e9e077874fde3c510c378b990594b84f282c53e9ec14a2da",
+      "skillPath": "skills/scenario-audio/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-2d-animation": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "976c9f8d4dfe26ee80a3a1c4196c1cd5236fc47d1fcb39cec1416753eb00a688",
+      "skillPath": "skills/scenario-blender-2d-animation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-animation": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "6376bc63c8a1f456ea9920aea423e7154aa3ad61821db622d2cb6ae173b8f80f",
+      "skillPath": "skills/dcc/blender/scenario-blender-animation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-blockout": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "a5efbf4162cc0b76d97d15abd1460bc716ae06c834c963981c265c045d35fcf0",
+      "skillPath": "skills/dcc/blender/scenario-blender-blockout/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-expert": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "a81fac9a8fb27e0dc270e9bee06af1f8d72e8bbedb7dc40b4cc95a97f6800f21",
+      "skillPath": "skills/dcc/blender/scenario-blender-expert/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-export": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "38a2765d0eae942f0b31a33848487275d9a8006e4374e881b191dcaebc689765",
+      "skillPath": "skills/dcc/blender/scenario-blender-export/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-geometry-nodes": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "8d16142a916e88cebd687e505527c14977f149c3a4e15db36fed63a6375481ab",
+      "skillPath": "skills/dcc/blender/scenario-blender-geometry-nodes/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-grease-pencil": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "943271dc049fa1e0d4cfd5709c39c0cf25ad5fbe518f3f411695c7ee31266d2f",
+      "skillPath": "skills/dcc/blender/scenario-blender-grease-pencil/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-hair": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "148ca908ae44da9a48f852b9c33baf9a736535034abfbf42c2ffda06aab3de07",
+      "skillPath": "skills/dcc/blender/scenario-blender-hair/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-hard-surface": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "4db498df8fc9144b14cc5951fb2ff397e7329d382b364d365b05fb59d4dc81b3",
+      "skillPath": "skills/dcc/blender/scenario-blender-hard-surface/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-lighting-rendering": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "85afccb3effe44b3cdb6829a95b9bcefa03bb670eacf37d943efd45e9e51cf2d",
+      "skillPath": "skills/dcc/blender/scenario-blender-lighting-rendering/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-previs-storyboard": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "36f1e3cf92e6b2fc2892036e4a14b11090ca6f25abed1d59f5927cf844f40bb5",
+      "skillPath": "skills/dcc/blender/scenario-blender-previs-storyboard/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-retopology": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "26122486d228c1fb2710b9abe362200253969e88e8b1113ce6898ac839e88b01",
+      "skillPath": "skills/dcc/blender/scenario-blender-retopology/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-rigging": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "9a9134a78245a1f921f9272bf9bcd9c0c4b156f59d43600fd50712017cbb7d13",
+      "skillPath": "skills/dcc/blender/scenario-blender-rigging/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-sculpting": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "359e857f4c3aed3b759df0baee4b2052dfa01ca3f02de33328a75a9b5daeb35c",
+      "skillPath": "skills/dcc/blender/scenario-blender-sculpting/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-texturing-shading": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "a7bb218825bf10c20b699d33ae3c3119eebdce723e6a068991fd069120e5e8dc",
+      "skillPath": "skills/dcc/blender/scenario-blender-texturing-shading/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-uv-baking": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "a77a60fdde46873f179033208f3fcf34e7f1f4161a1a8f35560bddf15581760f",
+      "skillPath": "skills/dcc/blender/scenario-blender-uv-baking/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-brand-kit": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "ca46c77ae5ab85a5c3a1776009e089a97005f7057dd1731c337d4378a6d6783b",
+      "skillPath": "skills/scenario-brand-kit/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-caption-studio": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "938d6b66303c4ae780e7ba1bce88b166cfbca3042efb643243381d4669363fe2",
+      "skillPath": "skills/scenario-caption-studio/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-chatgpt-pet-create": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "0b472729b2a060d7b7acb02c15816d400910a2e34677b947a3380b726e6a65f6",
+      "skillPath": "skills/scenario-chatgpt-pet-create/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-chatgpt-pet-update": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "fb348a076ea646b51c2296ba925eff6ce9e35660ec0784dc9242f520e538afdc",
+      "skillPath": "skills/scenario-chatgpt-pet-update/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-comic-creator": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "eeb764e0f0d4645b5d5913f1e0acc352c46815230de60de2e308e645ba5a5952",
+      "skillPath": "skills/scenario-comic-creator/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-consistency": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "f2f4cf1e633a26b6e760ea3620cfe91582a81a623db4582dbf3c0929389a3083",
+      "skillPath": "skills/scenario-consistency/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-delete-restore": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "e509cf9ee2bdd87fd5a31e5b4fd1e0d468974e836009952c07c4a31240cbad3a",
+      "skillPath": "skills/scenario-delete-restore/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-elevenlabs": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "01f2687b3c5c28c516b20d22723e9d17dc700df59b269a308bee8f3446c295fb",
+      "skillPath": "skills/scenario-elevenlabs/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-fan-cam": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "2822f2afe7e1d29baf7aa063835c53c5dbdf31b3aecd557e491a20aad306f14b",
+      "skillPath": "skills/scenario-fan-cam/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-formats": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "2d7775a6ef5c4fd8d21a5caf69fd930225ecaf611b87ad4a07584d770766a94b",
+      "skillPath": "skills/scenario-formats/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-game-assets": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "cc0ed6966d4113af216a28e08bf91b4473ea91160b7ceb5352d16e3ace0c402d",
+      "skillPath": "skills/scenario-game-assets/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-game-ua-ads": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "11fc37e56ef09e11e24d913a311e8f45aff77424c026a0dde956140f6899ba43",
+      "skillPath": "skills/scenario-game-ua-ads/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-gemini-image": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "7d9ccb98b68978314d7827c09a5b9bc0540994c544d126abe04157f2314bafe4",
+      "skillPath": "skills/scenario-gemini-image/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-gemini-omni": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "bf41cb1c452784bb6dfdc3a3ed569ee0ebd614f0d4c387f8c18f00c47e27a38d",
+      "skillPath": "skills/scenario-gemini-omni/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-godot-2d": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "62b4049e2d036149776d1fa1020f713979011194f5f4b7d0b12325cb8f332afe",
+      "skillPath": "skills/game-engines/godot/scenario-godot-2d/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-godot-3d-world": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "0d1443bfd2449d783a9c8d30dcd9ad2e51955d73c9e7fcc2351faef2edeacec5",
+      "skillPath": "skills/game-engines/godot/scenario-godot-3d-world/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-godot-animation": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "7660dd446e969bb5f6b5b787e1b124778a8e234d4c6b0cacfbeda9f49d811709",
+      "skillPath": "skills/game-engines/godot/scenario-godot-animation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-godot-architecture": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "a347e5e379aa90f30ad46666e21d47fcafbcd1c49df29965358b0b41540b3ca3",
+      "skillPath": "skills/game-engines/godot/scenario-godot-architecture/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-godot-audio": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "5a50fb0a44ed9984ab927f270805ee9bf2f1f7162b7cf352313924d5373eea16",
+      "skillPath": "skills/game-engines/godot/scenario-godot-audio/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-godot-expert": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "1ad3879c1acd9fe0340362847b0f8cad3e1a022a538fb72d0e781027e340b4a6",
+      "skillPath": "skills/game-engines/godot/scenario-godot-expert/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-godot-gameplay": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "75a3d95de0dc7ba062667d2e6842809b4395be9db9cecd7f9935df7fd1d963d3",
+      "skillPath": "skills/game-engines/godot/scenario-godot-gameplay/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-godot-multiplayer": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "7cdcd01c2e49315e119abd2057c654e7ee3f08f6a1806a5b03e8a75e44f1c3e7",
+      "skillPath": "skills/game-engines/godot/scenario-godot-multiplayer/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-godot-performance-export": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "1efe74314d07099405b6b17eac931e981e0b1bfc7e80470a872c97bba6b0a8f0",
+      "skillPath": "skills/game-engines/godot/scenario-godot-performance-export/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-godot-pipeline-automation": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "132127ff4ec30f2f50dfab6cfe7076401f9bf5ee9d43b459c9c246f33900f5e0",
+      "skillPath": "skills/game-engines/godot/scenario-godot-pipeline-automation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-godot-rendering-lighting": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "15d4fc071984c222259147eb33814bbef464f368577f2bce6eb0935077327467",
+      "skillPath": "skills/game-engines/godot/scenario-godot-rendering-lighting/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-godot-shaders": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "12167e6e093379064b88e8cc91f9a60aa6c1294993303799bfef98927e2234f2",
+      "skillPath": "skills/game-engines/godot/scenario-godot-shaders/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-godot-ui": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "1bfe6d51bf3f1e70a8db857c5376c5599c88366bba912e1ba69d8edb39b9a968",
+      "skillPath": "skills/game-engines/godot/scenario-godot-ui/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-godot-vfx": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "14559815ae52257a62c91b002703b6a49904e41b9434adaa525234362fd325e0",
+      "skillPath": "skills/game-engines/godot/scenario-godot-vfx/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-gpt-image": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "4d278d19800cbce636eede6c17c88d9f26b6658d16490ea706e47787d7303c6f",
+      "skillPath": "skills/scenario-gpt-image/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-grok-imagine-image": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "e1ad96143fde61ae95c1e7f0e86ffd7de39eb9c30ed78d053e30198f990afd9c",
+      "skillPath": "skills/scenario-grok-imagine-image/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-grok-imagine-video": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "1c18a029279bf721f541867599220506cbcfcf6d361ab6473776edbe7d3602bb",
+      "skillPath": "skills/scenario-grok-imagine-video/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-happywan-films": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "a831add569a5e872a5ba3f2ee4174057ec9fe34388e7308ca82bd9ae51f81c34",
+      "skillPath": "skills/scenario-happywan-films/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-identity-library": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "ff34060886dfbaad9542f95f1a1fa8dd9da098550cee5483b96920d8004813df",
+      "skillPath": "skills/scenario-identity-library/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-ideogram": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "867a99ac7805041d270a4a1f2ffcc78f439dc8b050607bd5a86baf48eda4d509",
+      "skillPath": "skills/scenario-ideogram/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-image": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "b294a859f3d0fcc9fb52eb991020260c820596d110628cae068143b88168462d",
+      "skillPath": "skills/scenario-image/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-image-editing": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "c6e3bdb3a02c5eb60f38f433c597dc0860131bbae78cdba9876eca1617420a30",
+      "skillPath": "skills/scenario-image-editing/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-inspiration": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "d954a9432cb2addc72e66821004da78590dd143b6b96b632f599960ebc1a08d8",
+      "skillPath": "skills/scenario-inspiration/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-kinetic-film": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "36d03a3de056e0060970254278eb20d552f4df9373b7a4ca05f700bbd0d60c36",
+      "skillPath": "skills/scenario-kinetic-film/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-kinetic-music-video": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "2bde9a6c7e9e6c8818a988aa4bb85cd2deea5f734fe1b400c9cea831a5e1935c",
+      "skillPath": "skills/scenario-kinetic-music-video/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-kling": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "f888495649e8776f8ad286aa3dca28ec0160d95ba80c099a1788fa142ec8698a",
+      "skillPath": "skills/scenario-kling/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-luma-image": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "4dd21613dd2afbd54e1df9d104a44ab7852f986fbadb0ffa2f61ceee252191c9",
+      "skillPath": "skills/scenario-luma-image/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-luma-video": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "36e57f96a83e5ba54b1a0abd7edfe32275e675512979dc5be8d525b5e27c67a6",
+      "skillPath": "skills/scenario-luma-video/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-mai-image": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "a12cea00edb223f6871e3e81b19b9612a817293f275de622313eb2b17b9ab15f",
+      "skillPath": "skills/scenario-mai-image/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-mangaka": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "8e88db1aa62c07d1848749cf467104aced5d15397d0fd9949401aa70447b57f0",
+      "skillPath": "skills/scenario-mangaka/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-maya-animation": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "ca598330d7542f3c3891b5c3a04ea95eb162852c7ef4e65197a2b341134cccc5",
+      "skillPath": "skills/dcc/maya/scenario-maya-animation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-maya-deformation": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "7560618a2d418efd5dd07de5e5b5e2fbaff5ebf5d6ca82f0b8a162902d3dd69b",
+      "skillPath": "skills/dcc/maya/scenario-maya-deformation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-maya-expert": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "29172d957cda3b92601d938f67a3f25aa3d7b948015c86d228922bb3a2fd245a",
+      "skillPath": "skills/dcc/maya/scenario-maya-expert/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-maya-fx": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "3702697de3e10d605afe6f645a6412ae9194cfbcd532ec7546853b17bcf136a7",
+      "skillPath": "skills/dcc/maya/scenario-maya-fx/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-maya-groom": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "ad729ca57b3bb6d60a670f9c850ed78081f02384cec07ec1f44c2c8fcd82c3f8",
+      "skillPath": "skills/dcc/maya/scenario-maya-groom/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-maya-lighting-rendering": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "6c0dda7a9693c219990246bfd5f116023e3110a06167e9e8023795c3970d2555",
+      "skillPath": "skills/dcc/maya/scenario-maya-lighting-rendering/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-maya-lookdev": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "53299eba11219b565204ee7d8a2db57b351e19aeaf95c1a1b475ae4cbabd2c80",
+      "skillPath": "skills/dcc/maya/scenario-maya-lookdev/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-maya-modeling": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "d00bbc0fc02ef88feab66622725ce124c15cac97b2b32ecbc31d1b6e0a46301c",
+      "skillPath": "skills/dcc/maya/scenario-maya-modeling/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-maya-pipeline-scripting": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "c61943ad1808771e9e45aaaea1d0fc1fc6bf977949324df9972b5764cc94dd4b",
+      "skillPath": "skills/dcc/maya/scenario-maya-pipeline-scripting/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-maya-retopology-uv": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "904f49d793950ca2149347b6b38767092700a4dcf134de1dc55cda2d6c1b4a7d",
+      "skillPath": "skills/dcc/maya/scenario-maya-retopology-uv/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-maya-rigging": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "bbcfbcb5d5bca709358db85bab4dfd2f13780f7d987435440ac70795084071b3",
+      "skillPath": "skills/dcc/maya/scenario-maya-rigging/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-meshy": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "6cee5440746c6a77011d6587347fe2324509d948af1274636549da81db7b0a5b",
+      "skillPath": "skills/scenario-meshy/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-minimax-music": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "d5a664bbe50bc25acef43e0f1d430982cfbd8d8e76dbaaa7c4c8dc387eb7f0fc",
+      "skillPath": "skills/scenario-minimax-music/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-minimax-video": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "d1405489b8f7075eb31874df0604810043e109bcf7e8016ef29d91834ec71373",
+      "skillPath": "skills/scenario-minimax-video/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-model-comparison": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "61cf6af884a07347de89e39c2835d7dd70b049bee286ba075f27a1fdc84701e0",
+      "skillPath": "skills/scenario-model-comparison/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-model-training": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "83a5147a692ad02c284a512e94203cb0532f9c6ae43b723d5bdff890f1597594",
+      "skillPath": "skills/scenario-model-training/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-moderation": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "635362f07a64decedbfdd86eacb6e4a9162b9105e53c00ef674fd3b7a0b1407b",
+      "skillPath": "skills/scenario-moderation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-motion-loops": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "96bd3188d708eee830ce7a500bd610b71147654cf1e65fc8fe2a0aadd6b62d6c",
+      "skillPath": "skills/scenario-motion-loops/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-multi-reference": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "eb6f400ac2cd2743405e8439c6de957b860e52f87cdcc9e83eee1490d4eee7bf",
+      "skillPath": "skills/scenario-multi-reference/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-orbit-views": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "7844a463651db5734faecb287f61340d558bf3938ec5cf955a65738e3f7e47f3",
+      "skillPath": "skills/scenario-orbit-views/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-patina-retexture": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "53768b70ac8a4de77e0893c6cece6f41dbbac5a8668ed34d579ea71d301e7e22",
+      "skillPath": "skills/scenario-patina-retexture/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-playable-ads": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "430aa15d8bf24d0b34980aca9b7146d05adf568804dbf183f8faaca4b54e479b",
+      "skillPath": "skills/scenario-playable-ads/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-product-shots": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "a90fc77a17071a584459682576d075b47dc5ad178cd1308fc4beec36e125400d",
+      "skillPath": "skills/scenario-product-shots/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-quality-gate": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "5d6800c401d1ae7e501d4194494b777c9d48a262c61ac9cf403879bbecd9581e",
+      "skillPath": "skills/scenario-quality-gate/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-reel-recast": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "45c3ed5b77ac0486bf54fcc5aa89371d159f1b2b0daf7ed7fed7d16f63247e0f",
+      "skillPath": "skills/scenario-reel-recast/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-refine-loop": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "7d417da1fcf623689277dce42cdb5289357fecd5f5845fab76be55d4a40fccb3",
+      "skillPath": "skills/scenario-refine-loop/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-report": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "6939b387ab27f519d3d0c1ace7c1c943b9da14fd94c0188809b816061a59c43a",
+      "skillPath": "skills/scenario-report/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-reve": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "be98e2144d1173081c5532c0780a072ed9ce871e18c44050d11fa69d32df40af",
+      "skillPath": "skills/scenario-reve/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-roblox-animation": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "85422467dfee4149344658ab3e8ff83c21560c434cad40221f591951a27b7f57",
+      "skillPath": "skills/game-engines/roblox/scenario-roblox-animation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-roblox-architecture": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "477d5bff87731f670ea28dc09eb5970f7c5999d14bab88c98323e8ac0687d7f6",
+      "skillPath": "skills/game-engines/roblox/scenario-roblox-architecture/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-roblox-assets": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "3fd99ed4ad29b8485861630be64b95570854329291113250031ae9a337d68650",
+      "skillPath": "skills/game-engines/roblox/scenario-roblox-assets/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-roblox-data": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "5142ab5c596dc3eefeb5daa6a11f02d27e064b1fc133f0718e5bae5f228fb737",
+      "skillPath": "skills/game-engines/roblox/scenario-roblox-data/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-roblox-environment": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "051e0143efc1e893bdc33f97683719a2437071e2aa8ad2757a108ffe26f0d144",
+      "skillPath": "skills/game-engines/roblox/scenario-roblox-environment/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-roblox-expert": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "2b472b5a02e3e73837389645e5d194248f18b6e8de957128b812b32ce0edf14e",
+      "skillPath": "skills/game-engines/roblox/scenario-roblox-expert/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-roblox-gameplay": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "200147283febbf4588335f39197435043ee841262d21667ef70621fdd89527cd",
+      "skillPath": "skills/game-engines/roblox/scenario-roblox-gameplay/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-roblox-luau": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "cb0a652c151c3bb2cbf301318cb998d34897cd690a57a3b3ec3e68caa1469454",
+      "skillPath": "skills/game-engines/roblox/scenario-roblox-luau/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-roblox-monetization": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "88b6af925ab45eb4f7139334b03b90605edfd73b82b46103927a740f1663985f",
+      "skillPath": "skills/game-engines/roblox/scenario-roblox-monetization/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-roblox-networking": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "440501636bf36ad9fc5eab9d10d78f564d898dafc76dea181257b93b68fd2ff2",
+      "skillPath": "skills/game-engines/roblox/scenario-roblox-networking/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-roblox-performance": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "684cb85a52e9374184f5631adba3c5c745dc2fdc7af944f9a17d057d8548f58c",
+      "skillPath": "skills/game-engines/roblox/scenario-roblox-performance/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-roblox-tooling": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "3871acafd66e042da4072d8fa1062925b534659b23d29dfcb2acf56977d3ec4c",
+      "skillPath": "skills/game-engines/roblox/scenario-roblox-tooling/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-roblox-ui": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "99066b9a6f709a99a15335c90f55af02fed53d07edd181ff55922ae3e0af0913",
+      "skillPath": "skills/game-engines/roblox/scenario-roblox-ui/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-roblox-vfx-audio": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "3708c0a6d58ef3fd2719765b369e46da1b86a69090968b2006d3335256591f18",
+      "skillPath": "skills/game-engines/roblox/scenario-roblox-vfx-audio/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-rodin": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "b7c9a53f678f317f46cc96c3991830e9b0cf30b22ef41c60b588550b1caeda7b",
+      "skillPath": "skills/scenario-rodin/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-runway": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "ab6404f44172cb4173aafddb03a5939ebd05531e38b43b6882b6e49ca37cc043",
+      "skillPath": "skills/scenario-runway/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-seedance": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "5e499d23cbec1d46db300bd83811e767685a6352de2772ed2ed389f0486bf029",
+      "skillPath": "skills/scenario-seedance/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-seedance-drafts": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "538a83916bf969cbc708ba84d0c6d2e53a2b4eaea314d1f1e0a681da2d4f3633",
+      "skillPath": "skills/scenario-seedance-drafts/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-seedance-music-video": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "030ff334af7c2aaf80d9a0a3b97e04113d125438c70ea3c3477aa7a76be5bd3a",
+      "skillPath": "skills/scenario-seedance-music-video/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-seedance-storyboard": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "281bbbca99379ef257af65005799f757c5accd8ab614c96652032f550e2a0809",
+      "skillPath": "skills/scenario-seedance-storyboard/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-seedream": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "847fa4979cc1c01612b64ed6f2c4cd32bd2be66ecb9a635d1d561e5af7288eb0",
+      "skillPath": "skills/scenario-seedream/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-side-view-game-kit": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "6135fff1db8cd7ff82ac31cea0726eaa861fabaef89247fb613aa12e07d38167",
+      "skillPath": "skills/scenario-side-view-game-kit/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-skyboxes": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "d93eddd87b2aab2cfc787d24b6fd55eba50d94643440af189143b648cdb7c12b",
+      "skillPath": "skills/scenario-skyboxes/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-sonilo": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "cb9bff8b08bbd67b84a79921de9749c417c3317b7995e0a39065daa38191c25d",
+      "skillPath": "skills/scenario-sonilo/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-sparc3d": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "a2ab836f9a8cddac8776e2a961ee55e9def8a440b7b2b74e52e039b59ef46eeb",
+      "skillPath": "skills/scenario-sparc3d/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-sprite-animation": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "fb552b87d41b3be6fd48bb590a91135f70317848bc225ad41eb0403ef4efc963",
+      "skillPath": "skills/scenario-sprite-animation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-storyboards": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "9f1e32e5bd72705503efb1257de45b463b14fcf538a5622a29c383a492aa866a",
+      "skillPath": "skills/scenario-storyboards/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-task-tracking": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "001f352ef9bf7f5a15f781e7d5796f9cb5a47c7902e9ec92166da1009f8c4ca7",
+      "skillPath": "skills/scenario-task-tracking/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-team-admin": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "de28f8bdb0a87d7e5c0fea00831a0a7536ff217817aef6f63fc469d01169bf79",
+      "skillPath": "skills/scenario-team-admin/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-text-overlay": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "8d499ff5f5d1647c7610b51e967be8d3ea66dba02583912d1955aa9bb14b7f66",
+      "skillPath": "skills/scenario-text-overlay/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-textures": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "1331348432fafd457dded79900b2b25d324872f465d292c34b3314384aced15d",
+      "skillPath": "skills/scenario-textures/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-thumbnails": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "26387885c16a9b4ef09b548933f620ac2b16226cf8b5aa13b867bd07294624c6",
+      "skillPath": "skills/scenario-thumbnails/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-ugc": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "a827646f57273335e5832395f68f7adbc795d628df478cb4d4629d8aa19bfb50",
+      "skillPath": "skills/scenario-ugc/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unity-2d": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "b71c7684ee68209e135c1e8ca8f40f26afe9774ce2d8e593552154e7594df013",
+      "skillPath": "skills/game-engines/unity/scenario-unity-2d/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unity-animation": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "8e4963c3cc67ab37c7c27458743e59e158dde0f9ed73b6a19e68c853ea01bea2",
+      "skillPath": "skills/game-engines/unity/scenario-unity-animation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unity-architecture": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "1becf292cec83896e83fcf1cb039abc87700a8607343945dd5a787c1d627fe0c",
+      "skillPath": "skills/game-engines/unity/scenario-unity-architecture/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unity-expert": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "ffd8a8ecbc17082f5de9d014be26d725423bf2a0381fac5ea4cb0567a576f76c",
+      "skillPath": "skills/game-engines/unity/scenario-unity-expert/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unity-gameplay": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "8f91c114a39dabda674793d0c0da32d5ba5fffdffb757bbc45c7847f6d470e50",
+      "skillPath": "skills/game-engines/unity/scenario-unity-gameplay/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unity-mobile": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "2a8ade81f704feafcebb48a39499a63011ef6f49144eabc309ae22594923a311",
+      "skillPath": "skills/game-engines/unity/scenario-unity-mobile/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unity-performance": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "604862bbff7550df1ade441fdc16de222679ec9c12d3716a1644a00ebc63c48a",
+      "skillPath": "skills/game-engines/unity/scenario-unity-performance/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unity-pipeline-automation": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "335aa38961e360b36ff1267c8a101e57e8c7832623aaa5950b6ed8e1a72fd283",
+      "skillPath": "skills/game-engines/unity/scenario-unity-pipeline-automation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unity-rendering-lighting": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "183594b25cba2aecceaa4dfabde6dd4079d8b84af008826c216613e12c21ca28",
+      "skillPath": "skills/game-engines/unity/scenario-unity-rendering-lighting/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unity-shaders": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "0a3a8f801fe31f6f618c59c3468c5a8d69cb236b2ddbd46ec69ba5d8694d03d3",
+      "skillPath": "skills/game-engines/unity/scenario-unity-shaders/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unity-ui": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "4211fc2eaaa4cd0273c452e6bb97f893de679d8b658bfc1c2b9bfca0ee1c8fd7",
+      "skillPath": "skills/game-engines/unity/scenario-unity-ui/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unity-vfx": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "bb186e7426765086eb1b3452ed0336a75732d8be65f46e68cd40207f64dbf41f",
+      "skillPath": "skills/game-engines/unity/scenario-unity-vfx/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unity-web": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "6e00cb35d2524e153666409321d2e6927d22892c4de136275cd591f4e7296c4d",
+      "skillPath": "skills/game-engines/unity/scenario-unity-web/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unity-world-building": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "ed7701d3b403208fb88056afb19acba41afb2db94a6f7587b7dc3588e4f848ff",
+      "skillPath": "skills/game-engines/unity/scenario-unity-world-building/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unreal-animation": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "916539e77e67714bf0ec59c5a706c273835ca813025d11e47ed7640e35fdb8f1",
+      "skillPath": "skills/game-engines/unreal/scenario-unreal-animation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unreal-cinematics": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "8643237c23da771cc1ac54eb7879aeb0910f6a3bafbee92ed8e6028ce315139d",
+      "skillPath": "skills/game-engines/unreal/scenario-unreal-cinematics/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unreal-expert": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "db2864b1ad3383f53c4a6d686b521929da97461f85cb344eeba479c012d92062",
+      "skillPath": "skills/game-engines/unreal/scenario-unreal-expert/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unreal-gameplay": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "45ecf2f2c944bb4dd83b0470670ea99ca6394c4f2cce0d2a244e72d9d3e655c5",
+      "skillPath": "skills/game-engines/unreal/scenario-unreal-gameplay/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unreal-lighting-rendering": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "b2f7aaba652d01da05d189a9d22e3606182089ef8914948c501cf49abc92c70a",
+      "skillPath": "skills/game-engines/unreal/scenario-unreal-lighting-rendering/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unreal-materials": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "d0be03270381888b6713013b94c5bd7ce19966dca76fa5b2a560a7d3d4247578",
+      "skillPath": "skills/game-engines/unreal/scenario-unreal-materials/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unreal-performance": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "28af0e26430fe5d88fc417b367cb395b1dcc538538202403b4b26480ad24ff4c",
+      "skillPath": "skills/game-engines/unreal/scenario-unreal-performance/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unreal-pipeline-automation": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "17329b8eded3945cef32b8c0466fcec7ab55cb7c0e79fdd2908cad766809e169",
+      "skillPath": "skills/game-engines/unreal/scenario-unreal-pipeline-automation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unreal-vfx": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "c87c6b1fb1cd9043e311327cea1d7fb71075ac9ab08a47240029a6e5e506f3f1",
+      "skillPath": "skills/game-engines/unreal/scenario-unreal-vfx/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unreal-world-building": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "74da244ca7173d174d8c1c53e1d7714476897364376cf27e987797a02c3eb91a",
+      "skillPath": "skills/game-engines/unreal/scenario-unreal-world-building/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-veo": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "87baccb724466859be647352a573676b82c865045b59ab3356d7249f58295e8a",
+      "skillPath": "skills/scenario-veo/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-video": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "3e6d4e977f02f9a6923f7c81fd7ae342fdc4bf3d2e65d6c6f8cea1cd7c110463",
+      "skillPath": "skills/scenario-video/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-video-ads": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "01f170ad9a6eaa67b2b26db4309d7fb4b4363a9cd99f42b34ab0a5444ff60965",
+      "skillPath": "skills/scenario-video-ads/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-video-assembly": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "98cd27f70771c411a8ff0b73db3ba6835fe8e8a7315c759eef12b5998e424950",
+      "skillPath": "skills/scenario-video-assembly/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-video-color-grade": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "971e2976a3d355c35d117d8121d422c883f41cc3825602aa7e4dfdd242f342c2",
+      "skillPath": "skills/scenario-video-color-grade/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-video-editing": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "7bd73f7136b9273f6a21133ccc0c56f093b1d163c46b26db02dc92eba2ff04af",
+      "skillPath": "skills/scenario-video-editing/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-video-to-motion": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "d8cb838298b12151d0292bcff78a5d21c1a5a7e2fceebbd59f1d38dd1925c95e",
+      "skillPath": "skills/scenario-video-to-motion/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-vidu": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "8fe40773ebc091d4e4e535a346bafd54cd0a628c6be8f9d3863e3a2dc44f8840",
+      "skillPath": "skills/scenario-vidu/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-walkable-room": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "ca7079a9bbf2f4f694bd04f772ecfee37d158a5f3e4eff9959dc1ba23b9e0641",
+      "skillPath": "skills/scenario-walkable-room/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-wan": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "9a872c0128d728916aa11a1201e0a98b1db543dd051ae5a44c10e0e655675911",
+      "skillPath": "skills/scenario-wan/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-workflow-authoring": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "811ad71acbd697f1a5c34eb2feeefa6b35ad93bf0fc33d7d1e88b834f9889021",
+      "skillPath": "skills/scenario-workflow-authoring/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-workflows": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "d9528e5b989373ec130ffb6c06d5e9ccf8828ea5ac1d6347707aa72855bdf8e0",
+      "skillPath": "skills/scenario-workflows/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-zbrush-automation": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "65953c363ede536eaccab97cad027b1d4ee56ad3f6e18a924e02715d97958542",
+      "skillPath": "skills/dcc/zbrush/scenario-zbrush-automation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-zbrush-character-creature": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "599033373a3e24014d97e77cb85b6ee34a34ce2278d9fd5f4b94b3037fa6f3a4",
+      "skillPath": "skills/dcc/zbrush/scenario-zbrush-character-creature/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-zbrush-expert": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "1826be8bfcbeb9dc5edf6f87a1e3b1e906fab0f3a9525d0918fb35da0a67b966",
+      "skillPath": "skills/dcc/zbrush/scenario-zbrush-expert/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-zbrush-hard-surface": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "ddc27d42643ef1d43878c91a7cca79764e4a65f0d4c672c1117d8890bf52b406",
+      "skillPath": "skills/dcc/zbrush/scenario-zbrush-hard-surface/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-zbrush-paint-render": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "ba283a05c805bfd3801cc32c277ecd32c28ac61489d35a0ef296506244e37f60",
+      "skillPath": "skills/dcc/zbrush/scenario-zbrush-paint-render/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-zbrush-pose-print": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "e02e73e068c9359721c94361f9c3e6f63d90b244cbcbac88a64f02c59f350136",
+      "skillPath": "skills/dcc/zbrush/scenario-zbrush-pose-print/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-zbrush-retopology-export": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "eea45bf8f58fd231790b2b2a0bbab3f2e5d6353bd406b07ffee7ce4c7c8b8102",
+      "skillPath": "skills/dcc/zbrush/scenario-zbrush-retopology-export/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-zbrush-sculpting": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "8f499547414a2bbf6ec6c8726af7aa01a6a16c5f94a36ea709f62cfb7ebca970",
+      "skillPath": "skills/dcc/zbrush/scenario-zbrush-sculpting/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-zbrush-stylized": {
+      "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+      "computedHash": "28f8a58fdf6525f16a81d2aa0c861da33cca0512f2fa0bb2070afb14aa1c8ec6",
+      "skillPath": "skills/dcc/zbrush/scenario-zbrush-stylized/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "setup-api-key": {
+      "commit": "0b96c4747da23706eb3dcd1a305f3424417d3c10",
+      "computedHash": "a2ba053366a4c07c6f845c3673f6d2aea97a8a9a45f91806c80405f8bf429af8",
+      "skillPath": "setup-api-key/SKILL.md",
+      "source": "elevenlabs/skills",
+      "sourceType": "github"
+    },
+    "shader-programming": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "dc7f24232d932a3abf1505617fda1bd433574932a786a9dff5802216218b4b12",
+      "skillPath": "skills/disciplines/shader-programming/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "sound-effects": {
+      "commit": "0b96c4747da23706eb3dcd1a305f3424417d3c10",
+      "computedHash": "5c0a1d653194633986f9887c599f3f98c595bce0fcb0e16dc5d90935ec65a6df",
+      "skillPath": "sound-effects/SKILL.md",
+      "source": "elevenlabs/skills",
+      "sourceType": "github"
+    },
+    "speech-engine": {
+      "commit": "0b96c4747da23706eb3dcd1a305f3424417d3c10",
+      "computedHash": "9069223d22eed5d440c48627bf39bbbe51aa6c4a15eb99d92be7dc00ca9ffd7f",
+      "skillPath": "speech-engine/SKILL.md",
+      "source": "elevenlabs/skills",
+      "sourceType": "github"
+    },
+    "speech-to-text": {
+      "commit": "0b96c4747da23706eb3dcd1a305f3424417d3c10",
+      "computedHash": "4b87ca33e1c3f83f3a292e09e3ca5c162aa790f6395eb63ddc97da1bbc6df4a3",
+      "skillPath": "speech-to-text/SKILL.md",
+      "source": "elevenlabs/skills",
+      "sourceType": "github"
+    },
+    "steam-publish": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "09eba3f3b5f9f50f811519fae604afee917b639f76588ce4950213bb9957046d",
+      "skillPath": "skills/workflows/steam-publish/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "surgical-patch": {
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "5fa48d8d44e476bd633b0dc856b8342a715b5d5416b01778df5d6245b360c9df",
+      "skillPath": "skills/surgical-patch/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github"
+    },
+    "survival-crafting": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "92be358e06dd4cf07b26394147a5a84b391ab18a9011da5c2f2af90bd6915588",
+      "skillPath": "skills/genres/survival-crafting/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "text-to-speech": {
+      "commit": "0b96c4747da23706eb3dcd1a305f3424417d3c10",
+      "computedHash": "fec523d1f12af3c06c94783129f2d556fafc9309ee3f13578170f7ef33c5f97e",
+      "skillPath": "text-to-speech/SKILL.md",
+      "source": "elevenlabs/skills",
+      "sourceType": "github"
+    },
+    "threejs-gltf-loading": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "de129df2ac66d0d0de32843a3c2af40e76631fbe756d2f1aa97f7267ea48bf9c",
+      "skillPath": "skills/web-engines/threejs-gltf-loading/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "threejs-materials-lighting": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "17f96bd58b0d8c872446086c0bfd0fa7994c9d589569acdf0b155204956dae4f",
+      "skillPath": "skills/web-engines/threejs-materials-lighting/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "threejs-scene-setup": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "22ed2b458b858018a602988327131417982965975edac739d12d425cf778d99c",
+      "skillPath": "skills/web-engines/threejs-scene-setup/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "token-saver-codex": {
+      "commit": "189dda743c3dd870e384753c47b72bc61c49616f",
+      "computedHash": "3b97bafe98ca0f4912880f0eb9354f4fd4fc409c22ea543d1e5f9e4a074a9bac",
+      "skillPath": "skills/token-saver-codex/SKILL.md",
+      "source": "otnc/skills_ai-agent-saving-tech",
+      "sourceType": "github"
+    },
+    "tower-defense": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "cd3ab1dc70525ed03356b9cf7b3c726e12aca0b0589ecb2df40836210eea8fda",
+      "skillPath": "skills/genres/tower-defense/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "ultracave": {
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "b9814ef35fbc9f4359f682c7f2e4944b30428f8c8d79463efa070f99fffaa453",
+      "skillPath": "skills/ultracave/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github"
+    },
+    "unity-animation": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "545d8f2f0032c51b051aebbe4dc3421a6cbd299cbe57b560c31f7263f8001e44",
+      "skillPath": "skills/unity/unity-animation/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "unity-build-pipeline": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "6c6434e56cd7499721adf990cfd67e0c0fee0e77a41205c635deb94eafc2e9a2",
+      "skillPath": "skills/unity/unity-build-pipeline/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "unity-build-size": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "6f65ff5b2bd69ac58d0e26af1ab9e89e576a36b90693bfb03bf56c89f6af71f3",
+      "skillPath": "skills/unity/unity-build-size/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "unity-csharp-scripting": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "896c35bf8e6a383bdadc27c9af7623b5405a5dcbb862811b36f131187145ba3c",
+      "skillPath": "skills/unity/unity-csharp-scripting/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "unity-input-system": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "7ee289954b61b6246eef7826d9f33b727b221c1a467f9479b74835c938edc61d",
+      "skillPath": "skills/unity/unity-input-system/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "unity-mcp-game-development": {
+      "commit": "00221bb0a8ffcb8eb577daf5ddf9e8d8edcdbc98",
+      "computedHash": "f57045db283d47dddbc59c1d140fd23780ea84c777bc89e3e41925e0fe07ada8",
+      "skillPath": "skills/unity-mcp-game-development/SKILL.md",
+      "source": "lovecatisgood-sudo/3d-asset-generation-blender-unity-game-development-skills",
+      "sourceType": "github"
+    },
+    "unity-navmesh": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "85021974de870e648f137d0b5fa7110350a8e29681352d0c45123174542571b9",
+      "skillPath": "skills/unity/unity-navmesh/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "unity-physics": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "0fd77e6d10aa173003d79e55284d086eed55159a941cb5400c83723b1476b524",
+      "skillPath": "skills/unity/unity-physics/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "unity-scriptableobjects": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "3653a37a2679725a93aee509974d06ad4e4c64a6e45071ef0290c034d6743120",
+      "skillPath": "skills/unity/unity-scriptableobjects/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "unity-tilemap-2d": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "1a2d989b693716c05c0d9237d235ef6f932798faed06c27cdf23d08dd02e8f6a",
+      "skillPath": "skills/unity/unity-tilemap-2d/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "unreal-behavior-trees": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "65c81f830692810252dcc39b384afa3093f9592d2fb599157e043afb6ff934df",
+      "skillPath": "skills/unreal/unreal-behavior-trees/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "unreal-blueprints": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "fe0661a1bcf407bf9e65d58103f88995b60823e097f054c7ba329aaeedc1d4bb",
+      "skillPath": "skills/unreal/unreal-blueprints/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "unreal-cpp-gameplay": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "2cfa32ccb1385377b539490be53a7129256799e6098204096f8e28cfea34c42a",
+      "skillPath": "skills/unreal/unreal-cpp-gameplay/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "unreal-enhanced-input": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "581d06b0f69d5560c62c6c76e07a05c87598bdca45de6cd54a67a61c88b8d91e",
+      "skillPath": "skills/unreal/unreal-enhanced-input/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "unreal-niagara": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "49548896b7c9912d0ad4d914a0beb6d67359c6f24148c7aa9222d90d3bdd6dc1",
+      "skillPath": "skills/unreal/unreal-niagara/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "unreal-packaging": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "86e4f032852f2756ce15232adc1199befff3a137cb9b15f4bd7b17469f907351",
+      "skillPath": "skills/unreal/unreal-packaging/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "update-skills-from-changelog": {
+      "commit": "0b96c4747da23706eb3dcd1a305f3424417d3c10",
+      "computedHash": "bc6a5e6d702317f781d0159096432c5f9e4b2870c8f63d9eda062d661c346204",
+      "skillPath": ".agents/skills/update-skills-from-changelog/SKILL.md",
+      "source": "elevenlabs/skills",
+      "sourceType": "github"
+    },
+    "verify-and-stop": {
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "130048a85c3d028f9e8bb9fa923143b11b55511c9c43ab3f155b6c8022e48f56",
+      "skillPath": "skills/verify-and-stop/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github"
+    },
+    "visual-novel": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "9018900cb40b42f0bfcc20a463c1e872526c218f68170706034826ea80fb0720",
+      "skillPath": "skills/genres/visual-novel/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "voice-changer": {
+      "commit": "0b96c4747da23706eb3dcd1a305f3424417d3c10",
+      "computedHash": "fdf1cc7d1508d7548b828d36745a2012eb3b425f61de6f7e390131c88f2db2f1",
+      "skillPath": "voice-changer/SKILL.md",
+      "source": "elevenlabs/skills",
+      "sourceType": "github"
+    },
+    "voice-isolator": {
+      "commit": "0b96c4747da23706eb3dcd1a305f3424417d3c10",
+      "computedHash": "8bc07ba491ce751835f29027fb879f54e518851bcb60fd29d1e0c39cc3a2547d",
+      "skillPath": "voice-isolator/SKILL.md",
+      "source": "elevenlabs/skills",
+      "sourceType": "github"
+    },
+    "web-game-playtest": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "5538c61501a1f7c37665d9290601d1ba98bdb4c40efe7b4392e586624a9f0e60",
+      "skillPath": "skills/web-engines/web-game-playtest/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
